@@ -16,7 +16,7 @@ For installation instructions, see the [README.md](https://github.com/ecds/OpenT
 - **Tour Stop Media**:  where you create, edit, and delete tour stop media (only images at this point)
 - **Tour Stop**:  where you can create, edit, and delete tour stops.
 
-*It’s important to note that when you click Tour Stop Media for example, it lists all of the media available for all tours, which you then allocate, and the same for the other categories.*
+> *It’s important to note that when you click Tour Stop Media for example, it lists all of the media available for all tours, which you then allocate, and the same for the other categories.*
 
 To make a new tour, click "**Tour**" , and choose "**Tours**". Which gives us the ability to create, edit, and delete tours.
 
