@@ -41,7 +41,7 @@ Once you have completed these steps,  click “**Save**”  at the bottom of the
 
 ### 4. We will deal with “*Tour Info*” and “*Tour Stops*” now.  Click "*+ Add Another Tour Info*.”  Here, we can add multiple pieces of information for the tour that will appear as a menu on the main page.
 
-*Notice that the position option orders the tour info entries.*
+> *Notice that the position option orders the tour info entries.*
 
 ### 5.  Then under “*Tour Stops*”, click on "*+ Add Another Tour Stop*" in order to add multiple tour stops. 
 
