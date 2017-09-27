@@ -2,15 +2,15 @@
 
 For installation instructions, see the [README.md](https://github.com/ecds/OpenTourBuilder/blob/master/README.md). This is an overview using OpenTour for your projects. It assumes you already have OpenTour set up on your system and have a url ready.
 
-#### 1. Access your main administration page using the *login page*. This manual uses Emory University’s Campus Tour as an example. The login page looks like this:
+### 1. Access your main administration page using the *login page*. This manual uses Emory University’s Campus Tour as an example. The login page looks like this:
 
 ![Login Screen](https://github.com/jcmundy/embertestapp/blob/c84d9120760ebf6c6d397f29e8f56a191b9c1452/public/images/LoginScreen.png "Login Screen")
 
-#### 2. After login, you’ll see an *overview screen*.  Ignore "*Auth*" and "*Sites*". Most of your work will occur through “*Tours*” under the “*Tour*” header.
+### 2. After login, you’ll see an *overview screen*.  Ignore "*Auth*" and "*Sites*". Most of your work will occur through “*Tours*” under the “*Tour*” header.
 
 ![Main Admin Screen]( https://github.com/jcmundy/embertestapp/blob/master/public/images/MainAdminScreen.png "Main Administration Page")
 
-##### The first four options under Tours include:
+#### The first four options under Tours include:
 - **Directions Modes**:  where you can add and delete custom types of transportation that Google Maps will utilize in your tour
 - **Tour Info**:  which lets you create, edit, and delete tour information.
 - **Tour Stop Media**:  where you create, edit, and delete tour stop media (only images at this point)
@@ -20,7 +20,7 @@ For installation instructions, see the [README.md](https://github.com/ecds/OpenT
 
 To make a new tour, click "**Tour**" , and choose "**Tours**". Which gives us the ability to create, edit, and delete tours.
 
-#### 3. This "*Tours*" page allows you to add a new tour or select an existing tour in order to make edits. Let's make a new tour by selecting "*Add Tour.*"
+### 3. This "*Tours*" page allows you to add a new tour or select an existing tour in order to make edits. Let's make a new tour by selecting "*Add Tour.*"
 
 ![Add Tour](https://github.com/jcmundy/embertestapp/blob/master/public/images/AddTour.png "Add Tour")
 
@@ -28,7 +28,7 @@ To make a new tour, click "**Tour**" , and choose "**Tours**". Which gives us th
 
 ![New Tour]( https://github.com/jcmundy/embertestapp/blob/master/public/images/NewTour.png "New Tour")
 
-##### The fields for this screen include the following:
+#### The fields for this screen include the following:
 - **Name**:  Tour name
 - **Published**:  Check this box to have your tour published and viewable at your address (e.g. http://tour.emory.edu/).
 - **Description**:  This should be the Tour description that appears on the main tour page.
@@ -39,11 +39,11 @@ To make a new tour, click "**Tour**" , and choose "**Tours**". Which gives us th
 
 Once you have completed these steps,  click “**Save**”  at the bottom of the window.
 
-#### 4. We will deal with “*Tour Info*” and “*Tour Stops*” now.  Click "*+ Add Another Tour Info*.”  Here, we can add multiple pieces of information for the tour that will appear as a menu on the main page.
+### 4. We will deal with “*Tour Info*” and “*Tour Stops*” now.  Click "*+ Add Another Tour Info*.”  Here, we can add multiple pieces of information for the tour that will appear as a menu on the main page.
 
 *Notice that the position option orders the tour info entries.*
 
-#### 5.  Then under “*Tour Stops*”, click on "*+ Add Another Tour Stop*" in order to add multiple tour stops. 
+### 5.  Then under “*Tour Stops*”, click on "*+ Add Another Tour Stop*" in order to add multiple tour stops. 
 
 It’s important to notice that the first tour stop entry (the one we give position 0) will, by default, be treated as the introduction to the tour and starting point, and will not appear under the *Tour Stop* header on the tour page. This allows us to see all of the stops as an overview.
 
@@ -59,7 +59,7 @@ Here you can also fill in a lot of information about the tour, such as:
 
 ![Tour Stop Screen]( https://github.com/jcmundy/embertestapp/blob/master/public/images/TourStopScreen.png "New Tour Stop")
 
-#### 6.  Now we technically have all that we need to complete a tour. However, OpenTour organizes the information we’re populating here to make it easier.
+### 6.  Now we technically have all that we need to complete a tour. However, OpenTour organizes the information we’re populating here to make it easier.
 
 Back on the “**Tour**” page we loaded earlier, we see several other options. You shouldn’t need to use the **Directions** options as they’re already created for you. Look at the option for “**Tour Stops**” for instance. This is an overview of all of the stops we have created in one place. You can add new stops here as well as from the individual tour page we were using earlier.
 
@@ -67,7 +67,7 @@ This is particularly helpful if you’re creating several different tours and wa
 
 ![Tour Page]( https://github.com/jcmundy/embertestapp/blob/master/public/images/TourPage.png "Tour Page")
 
-#### 7.  The last thing we need to review is how to add images to the tour stops. If we go back to the “*Tour*” page, and  click “*Tour Stop Media*” it takes us to a page where we can add images to go with different stops. It works like the “*Tour Stops*” page.
+### 7.  The last thing we need to review is how to add images to the tour stops. If we go back to the “*Tour*” page, and  click “*Tour Stop Media*” it takes us to a page where we can add images to go with different stops. It works like the “*Tour Stops*” page.
 
 ![Tour Stop Media Page]( https://github.com/jcmundy/embertestapp/blob/master/public/images/TourStopMediaPage.png "Tour Stop Media Page")
 
@@ -75,7 +75,7 @@ To add a new image, click “**+ Add Tour Stop Media**” and choose the stop wh
 
 If you have an image you want to put on a different stop go back to “**Tour Stop Media**”, click the image and use the *drop down menu* to decide to which tour to allocate it, and click “**Save**.”
 
-#### 8. Here's what the published tour looks like: You see the “splash image” here at tour.emory.edu.
+### 8. Here's what the published tour looks like: You see the “splash image” here at tour.emory.edu.
 
 ![Emory Tour Splash Page]( https://github.com/jcmundy/embertestapp/blob/master/public/images/EmoryTourSplashPage.png "Emory Tour Splash Page")
 
@@ -90,4 +90,4 @@ At the top left is the menu.
 
 The top of the page is the tour introduction, which is populated with the information you put in the first “*Tour Stop*” when you first created your tour. The first “*Tour Stop*” is programmed to be an overview stop, so clicking on the *maps* icon brings up the map overview.
 
-#### 9. Scrolling down to the first stop on the tour and clicking the map icon should bring up all of my information about that stop. You can click the “*i*” icon again to toggle back, and continue exploring your tour.
+### 9. Scrolling down to the first stop on the tour and clicking the map icon should bring up all of my information about that stop. You can click the “*i*” icon again to toggle back, and continue exploring your tour.
