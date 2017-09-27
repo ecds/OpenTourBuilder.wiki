@@ -4,7 +4,7 @@ For installation instructions, see the [README.md](https://github.com/ecds/OpenT
 
 #### 1. Access your main administration page using the *login page*. This manual uses Emory University’s Campus Tour as an example. The login page looks like this:
 
-![Login Screen](https://github.com/jcmundy/embertestapp/blob/master/public/images/LoginScreen.png "Login Screen")
+![Login Screen](https://github.com/jcmundy/embertestapp/blob/c84d9120760ebf6c6d397f29e8f56a191b9c1452/public/images/LoginScreen.png "Login Screen")
 
 #### 2. After login, you’ll see an *overview screen*.  Ignore "*Auth*" and "*Sites*". Most of your work will occur through “*Tours*” under the “*Tour*” header.
 
