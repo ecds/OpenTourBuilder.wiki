@@ -39,9 +39,10 @@ To make a new tour, click "**Tour**" , and choose "**Tours**". Which gives us th
 
 Once you have completed these steps,  click “**Save**”  at the bottom of the window.
 
-### 4. We will deal with “*Tour Info*” and “*Tour Stops*” now.  Click "*+ Add Another Tour Info*.”  Here, we can add multiple pieces of information for the tour that will appear as a menu on the main page.
+### 4. We will deal with “*Tour Info*” and “*Tour Stops*” now.  On the Tour page that you just created, you can click "*+ Add Another Tour Info*.”  Here, we can add multiple pieces of information for the tour that will appear as a menu on the main page. 
 
-> *Notice that the position option orders the tour info entries.*
+> These can include an About page, or any other information you want to share overall.
+> *Notice that the position option orders the tour info entries. You can number them to order them.*
 
 ### 5.  Then under “*Tour Stops*”, click on "*+ Add Another Tour Stop*" in order to add multiple tour stops. 
 
@@ -56,6 +57,7 @@ Here you can also fill in a lot of information about the tour, such as:
 - **Park lat/Park lng**: Enter the latitude and longitude coordinates for the tour stop parking location.
 - **Directions intro**: Enter directions information.
 - **Directions notes**: Enter any notes pertaining to specific directions.
+- **Position**: The number of the order in which you want the stop to appear in your tour. Give the first entry '0' and it will show up as your introduction.  Then number from '1'.
 
 ![Tour Stop Screen]( https://github.com/jcmundy/embertestapp/blob/master/public/images/TourStopScreen.png "New Tour Stop")
 
