@@ -71,8 +71,8 @@ Here you can also fill in a lot of information about the tour, such as:
 
 ### 6.  Now we technically have all that we need to complete a tour. However, OpenTour organizes the information we’re populating here to make it easier.
 
-Back on the “**Tour**” main menu, we see several other options. 
-You shouldn’t need to use the **Directions** options as they’re already created for you. 
+Back on the “**Tour**” main menu, we see several other options. <br/>
+You shouldn’t need to use the **Directions** options as they’re already created for you.  <br/>
 Look at the option for “**Tour Stops**”. This is an overview of all of the stops we have created (for all tours together) in one place. You can add new stops here as well as from the individual tour page we were using earlier. The "**Tour Info**" option functions the same way, listing all Tour Info.
 
 This is particularly helpful if you’re creating several different tours and want to switch a stop from one to another. If you click on a “**stop**” for example, you can use the *drop down menu* to decide to which tour to allocate it. Clicking “**Tour Info**” works exactly the same way.
