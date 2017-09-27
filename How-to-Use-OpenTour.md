@@ -51,8 +51,9 @@ The fields includes:
 
 > *Notice that the position option orders the tour info entries. You can number them to order them.*
 
-### 5.  Then under “*Tour Stops*”, click on "*+ Add Another Tour Stop*" in order to add multiple tour stops. 
+### 5.  Then further down on your Tour page, under “*Tour Stops*”, click on "*+ Add Another Tour Stop*" in order to add multiple tour stops. 
 
+> You can also add "*Tour Stops*" and "*Tour Info*" from their own menus from the main page.
 > It’s important to notice that the first tour stop entry (the one we give position 0) will, by default, be treated as the introduction to the tour and starting point, and will not appear under the *Tour Stop* header on the tour page. This allows us to see all of the stops as an overview.
 
 Here you can also fill in a lot of information about the tour, such as:
