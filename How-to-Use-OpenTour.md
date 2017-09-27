@@ -45,7 +45,7 @@ Once you have completed these steps,  click “**Save**”  at the bottom of the
 
 ### 5.  Then under “*Tour Stops*”, click on "*+ Add Another Tour Stop*" in order to add multiple tour stops. 
 
-It’s important to notice that the first tour stop entry (the one we give position 0) will, by default, be treated as the introduction to the tour and starting point, and will not appear under the *Tour Stop* header on the tour page. This allows us to see all of the stops as an overview.
+> It’s important to notice that the first tour stop entry (the one we give position 0) will, by default, be treated as the introduction to the tour and starting point, and will not appear under the *Tour Stop* header on the tour page. This allows us to see all of the stops as an overview.
 
 Here you can also fill in a lot of information about the tour, such as:
 - **Name**:  This is the name of specific tour stop.
