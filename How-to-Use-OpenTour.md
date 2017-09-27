@@ -39,9 +39,16 @@ To make a new tour, click "**Tour**" , and choose "**Tours**". Which gives us th
 
 Once you have completed these steps,  click “**Save**”  at the bottom of the window.
 
-### 4. We will deal with “*Tour Info*” and “*Tour Stops*” now.  On the Tour page that you just created, you can click "*+ Add Another Tour Info*.”  Here, we can add multiple pieces of information for the tour that will appear as a menu on the main page. 
+### 4. We will deal with “*Tour Info*” and “*Tour Stops*” now.  On the Tour page that you just created, you can click "*+ Add Another Tour Info*.”  
 
-> These can include an About page, or any other information you want to share overall.
+> Here, we can add multiple pieces of information for the tour that will appear as a menu on the main page. These can include an About page, or any other information you want to share overall.
+
+The fields includes:
+- **Name**: The name of the page.
+- **Description**: The text you want included.
+- **Position**: The number of the order in which you want the page to appear in the menu (1, 2, etc.).
+- **Icon**: You can choose from a list of icons, such as the *house* icon or the *circle* icon.
+
 > *Notice that the position option orders the tour info entries. You can number them to order them.*
 
 ### 5.  Then under “*Tour Stops*”, click on "*+ Add Another Tour Stop*" in order to add multiple tour stops. 
