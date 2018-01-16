@@ -99,6 +99,7 @@ The fields on "Add Tour Info" include:
 Here you can also fill in a lot of information about the tour, such as:
 - **Name**:  This is the name of specific tour stop.
 - **Description**:  Enter the description of the tour stop, as well as images, videos, and other formatting styles. 
+- **Metadescription**:  Enter the text, which can be a repetition of text from the Description field, that you would want to show up if the stop was linked in a Tweet, and which will show up along with the name of the stop on the general tour map (in the pop-up).
 - **Article link**:  Link to outside article that provides more information on tour stop. Will appear on site as a link that reads "**Learn more**."
 - **Video embed**:  This lets you insert a video embed code for a YouTube video. This is a better option than uploading the video directly to the site which can make your tour load slowly.
 - **Lat/Lng**: Insert latitude and longitude coordinates to allow the tour stop to appear on the Google Maps insert.
