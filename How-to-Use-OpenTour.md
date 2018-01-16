@@ -122,11 +122,11 @@ These pages are particularly helpful if you’re creating several different tour
 
 ### 7.  The last thing we need to review is how to add images to the tour stops. If we go back to the “*Home*” page, and  click “*Tour Stop Media*” under “*Tour*” it takes us to a page where we can add images to go with different stops. It works like the “*Tour Stops*” page.
 
-To add a new image, click the “**+ Add Tour Stop Media**” button. Then, choose the stop where you want it to go. 
+To add a new image, click the “**+ Add Tour Stop Media**” button. Then, in the form that appears, choose the stop where you want the image to display from the drop-down menu. 
 
 ![Tour Stop Media Page]( https://github.com/jcmundy/embertestapp/blob/master/public/images/TourStopMediaPage.png "Tour Stop Media Page")
 
-Then, fill in the information about the picture, such as the Title and caption.  **Upload** your picture, and  click “**Save**.”<br/>
+Fill in the information about the picture, such as the Title and caption.  **Upload** your picture with the "**Choose File**" button, and  click “**Save**.” The Metadata field is a good place for licensing information that you want to show in search engines.<br/>
 If you have an image you want to put on a different stop go back to “**Tour Stop Media**”, click the image and use the *drop down menu* to decide to which tour to allocate it, and click “**Save**.”
 
 ### 8. Here's what the published tour looks like: You see the “splash image” here at tour.emory.edu.
