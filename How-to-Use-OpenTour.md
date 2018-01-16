@@ -79,11 +79,21 @@ The fields on "Add Tour Info" include:
 - **Position**: The number of the order in which you want the page to appear in the menu (1, 2, etc.).
 - **Icon**: You can choose from a list of icons, such as the *house* icon or the *circle* icon.
 
-> *Notice that the position option orders the tour info entries. You can number them to order them.*
+> *Notice that the position option orders the tour info entries. You can number them to order them. You can also reorder them from within your original Tour page in the Tour/Tours menu, if you want to change their order later.*
 
-### 5.  Then further down on your Tour page, under “*Tour Stops*”, click on "*+ Add Another Tour Stop*" in order to add multiple tour stops. 
+### 5.  Now let us consider “*Tour Stops*”. Further down on your Tour page, under “*Tour Stops*”, click on "*+ Add Another Tour Stop*" in order to add multiple tour stops. 
 
-> You can also add "*Tour Stops*" and "*Tour Info*" from their own menus from the main page.
+![Add Tour Stops]( https://github.com/jcmundy/embertestapp/blob/master/public/images/AddTourStop.png "New Tour Stop")
+
+#### You can also add "*Tour Stops*" from its own menu from the main page, as we showed with "*Tour Info*". As with "*Tour Info*", go to "*Home*", then "*Tour Stop*". 
+
+![To Tour Info]( https://github.com/jcmundy/embertestapp/blob/master/public/images/WherePages.png "Select Tour Info")
+
+##### This will allow you to choose the *+ Add Tour Stop* button, which opens the same Tour Stop form.
+
+![Add Tour Stop2]( https://github.com/jcmundy/embertestapp/blob/master/public/images/AddTourStop2.png "Add Tour Stop2")
+
+> If you add a Tour Info or a Tour Stop from its own menu, instead of the Tour page, you will have to select your Tour from the drop down menu.
 > It’s important to notice that the first tour stop entry (the one we give position 0) will, by default, be treated as the introduction to the tour and starting point, and will not appear under the *Tour Stop* header on the tour page. This allows us to see all of the stops as an overview.
 
 Here you can also fill in a lot of information about the tour, such as:
