@@ -120,7 +120,7 @@ We have gone over the “**Tour Stops**”, which will now include an overview o
 
 These pages are particularly helpful if you’re creating several different tours and want to switch a stop or info page from one tour to another. If you click on a “**stop**” for example, you can use the *drop down menu* to decide to which tour to allocate it. Clicking “**Tour Info**” works exactly the same way.
 
-### 7.  The last thing we need to review is how to add images to the tour stops. If we go back to the “*Tour*” page, and  click “*Tour Stop Media*” it takes us to a page where we can add images to go with different stops. It works like the “*Tour Stops*” page.
+### 7.  The last thing we need to review is how to add images to the tour stops. If we go back to the “*Home*” page, and  click “*Tour Stop Media*” under “*Tour*” it takes us to a page where we can add images to go with different stops. It works like the “*Tour Stops*” page.
 
 ![Tour Stop Media Page]( https://github.com/jcmundy/embertestapp/blob/master/public/images/TourStopMediaPage.png "Tour Stop Media Page")
 
