@@ -41,9 +41,29 @@ Once you have completed these steps,  click “**Save**”  at the bottom of the
 
 ### 4. We will deal with “*Tour Info*” now.  “*Tour Info*” and “*Tour Stops*” can both be added in two places. First, on the Tour page that you just created, you can click "*+ Add Another Tour Info*.” Or, you can return to the “*Home*” page and select the “*Tour Info*” page.
 
-> With “*Tour Info*” we can add multiple pages of information for the tour (that are not part of stops) that will appear as a menu on the main page. These can include an About page, or any other information you want to share overall.
+![Add Tour Info]( https://github.com/jcmundy/embertestapp/blob/master/public/images/AddTour_TourStopsInfos.png "New Tour Info or Stops")
 
-The fields includes:
+![Add Tour Info2]( https://github.com/jcmundy/embertestapp/blob/master/public/images/AddTourInfo.png "New Tour Info")
+
+###Or, you can return to the “*Home*” page by the link on the top left and select the “*Tour Info*” page.
+
+![Back to Home]( https://github.com/jcmundy/embertestapp/blob/master/public/images/BacktoHome.png "Back Home")
+
+![To Tour Info]( https://github.com/jcmundy/embertestapp/blob/master/public/images/WherePages.png "Select Tour Info")
+
+###For this option, select the “*Tour Info*” page, and then the *+ Add Tour Info* button.
+
+![Tour Info Add New]( https://github.com/jcmundy/embertestapp/blob/master/public/images/AddTourInfo2.png "Add Tour Info Option 2")
+
+> With “*Tour Info*”s we can add multiple pages of information for the tour (that are not part of stops). These will appear as a menu on the main page. These can include an About page, or any other information you want to share overall.
+
+![Tour Info Menu]( https://github.com/jcmundy/embertestapp/blob/master/public/images/TourInfosMenu.png "Tour Info Menu")
+
+> The Home, "info", and star icons are the “*Tour Info*”s menu.
+
+![Add Tour Info2]( https://github.com/jcmundy/embertestapp/blob/master/public/images/AddTourInfo.png "New Tour Info")
+
+The fields on "Add Tour Info" include:
 - **Name**: The name of the page.
 - **Description**: The text you want included.
 - **Position**: The number of the order in which you want the page to appear in the menu (1, 2, etc.).
