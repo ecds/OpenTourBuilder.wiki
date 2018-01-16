@@ -87,7 +87,7 @@ The fields on "Add Tour Info" include:
 
 #### You can also add "*Tour Stops*" from its own menu from the main page, as we showed with "*Tour Info*". As with "*Tour Info*", go to "*Home*", then "*Tour Stop*". 
 
-![To Tour Info]( https://github.com/jcmundy/embertestapp/blob/master/public/images/WherePages.png "Select Tour Info")
+![To Tour Stop]( https://github.com/jcmundy/embertestapp/blob/master/public/images/WherePages.png "Select Tour Stop")
 
 ##### This will allow you to choose the *+ Add Tour Stop* button, which opens the same Tour Stop form.
 
@@ -112,13 +112,13 @@ Here you can also fill in a lot of information about the tour, such as:
 
 ### 6.  Now we technically have all that we need to complete a tour. However, OpenTour organizes the information we’re populating here to make it easier.
 
-Back on the “**Tour**” main menu, we see several other options. <br/>
+Back on the “**Tour**” main menu, we see several options. <br/>
 You shouldn’t need to use the **Directions** options as they’re already created for you.  <br/>
-Look at the option for “**Tour Stops**”. This is an overview of all of the stops we have created (for all tours together) in one place. You can add new stops here as well as from the individual tour page we were using earlier. The "**Tour Info**" option functions the same way, listing all Tour Info.
+We have gone over the “**Tour Stops**”, which will now include an overview of all of the stops we have created (for all tours together) in one place. As we covered, you can add new stops here as well as from the individual tour page we were using earlier. We also looked at the "**Tour Info**" option, which functions the same way, listing all Tour Info pages.
 
-This is particularly helpful if you’re creating several different tours and want to switch a stop from one to another. If you click on a “**stop**” for example, you can use the *drop down menu* to decide to which tour to allocate it. Clicking “**Tour Info**” works exactly the same way.
+![Home]( https://github.com/jcmundy/embertestapp/blob/master/public/images/WherePages.png "Home Info")
 
-![Tour Page]( https://github.com/jcmundy/embertestapp/blob/master/public/images/TourPage.png "Tour Page")
+These pages are particularly helpful if you’re creating several different tours and want to switch a stop or info page from one tour to another. If you click on a “**stop**” for example, you can use the *drop down menu* to decide to which tour to allocate it. Clicking “**Tour Info**” works exactly the same way.
 
 ### 7.  The last thing we need to review is how to add images to the tour stops. If we go back to the “*Tour*” page, and  click “*Tour Stop Media*” it takes us to a page where we can add images to go with different stops. It works like the “*Tour Stops*” page.
 
