@@ -24,7 +24,7 @@ To make a new tour, click "**Tour**" , and choose "**Tours**". Which gives us th
 
 ![Add Tour](https://github.com/jcmundy/embertestapp/blob/master/public/images/AddTour.png "Add Tour")
 
-> “**Add Tour**” takes us to a page that allows us to create and customize the main tour page (what you see when you go to your published site) with a number of details, including adding tour info and tour stops. Most of these are pretty self- explanatory, but to overview:
+> “**Add Tour**” takes us to a page with a form to create and customize the main tour page (what you see when you go to your published site) and a number of basic details about the tour. The 'tour' page also includes places for adding "tour info" and "tour stops". Most of these are pretty self- explanatory, but to overview:
 
 ![New Tour]( https://github.com/jcmundy/embertestapp/blob/master/public/images/NewTour.png "New Tour")
 
