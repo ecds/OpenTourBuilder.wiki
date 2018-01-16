@@ -94,7 +94,7 @@ The fields on "Add Tour Info" include:
 ![Add Tour Stop2]( https://github.com/jcmundy/embertestapp/blob/master/public/images/AddTourStop2.png "Add Tour Stop2")
 
 > If you add a Tour Info or a Tour Stop from its own menu, instead of the Tour page, you will have to select your Tour from the drop down menu.
-> It’s important to notice that the first tour stop entry (the one we give position 0) will, by default, be treated as the introduction to the tour and starting point, and will not appear under the *Tour Stop* header on the tour page. This allows us to see all of the stops as an overview.
+> It’s **important** to notice that the first tour stop entry (the one we give position 0) will, by default, be treated as the introduction to the tour and starting point, and will not appear under the *Tour Stop* header on the tour page. This allows us to see all of the stops as an overview. So, you **need** to enter an "Introduction" or "Welcome" stop in the first position in addition to all your other tour stops.
 
 Here you can also fill in a lot of information about the tour, such as:
 - **Name**:  This is the name of specific tour stop.
