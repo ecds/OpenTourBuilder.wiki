@@ -39,19 +39,19 @@ To make a new tour, click "**Tour**" , and choose "**Tours**". Which gives us th
 
 Once you have completed these steps,  click “**Save**”  at the bottom of the window.
 
-### 4. We will deal with “*Tour Info*” now.  “*Tour Info*” and “*Tour Stops*” can both be added in two places. First, on the Tour page that you just created, you can click "*+ Add Another Tour Info*.” Or, you can return to the “*Home*” page and select the “*Tour Info*” page.
+### 4. We will deal with “*Tour Info*” now.  “*Tour Info*” and “*Tour Stops*” can both be added in two places. First, on the Tour page that you just created, you can click "*+ Add Another Tour Info*.” 
 
 ![Add Tour Info]( https://github.com/jcmundy/embertestapp/blob/master/public/images/AddTour_TourStopsInfos.png "New Tour Info or Stops")
 
 ![Add Tour Info2]( https://github.com/jcmundy/embertestapp/blob/master/public/images/AddTourInfo.png "New Tour Info")
 
-###Or, you can return to the “*Home*” page by the link on the top left and select the “*Tour Info*” page.
+### Or, you can return to the “*Home*” page by the link on the top left and select the “*Tour Info*” page.
 
 ![Back to Home]( https://github.com/jcmundy/embertestapp/blob/master/public/images/BacktoHome.png "Back Home")
 
 ![To Tour Info]( https://github.com/jcmundy/embertestapp/blob/master/public/images/WherePages.png "Select Tour Info")
 
-###For this option, select the “*Tour Info*” page, and then the *+ Add Tour Info* button.
+### For this option, select the “*Tour Info*” page, and then the *+ Add Tour Info* button.
 
 ![Tour Info Add New]( https://github.com/jcmundy/embertestapp/blob/master/public/images/AddTourInfo2.png "Add Tour Info Option 2")
 
