@@ -41,6 +41,8 @@ Once you have completed these steps,  click “**Save**”  at the bottom of the
 
 ### 4. We will deal with “*Tour Info*” now.  “*Tour Info*” and “*Tour Stops*” can both be added in two places. First, on the Tour page that you just created, you can click "*+ Add Another Tour Info*.” 
 
+> With “*Tour Info*”s we can add multiple pages of information for the tour (that are not part of stops). These will appear as a menu on the main page. These can include an About page, or any other information you want to share overall.
+
 ![Add Tour Info]( https://github.com/jcmundy/embertestapp/blob/master/public/images/AddTour_TourStopsInfos.png "New Tour Info or Stops")
 
 ##### This will bring up the following form.
@@ -61,11 +63,13 @@ Once you have completed these steps,  click “**Save**”  at the bottom of the
 
 ![Tour Info Add New]( https://github.com/jcmundy/embertestapp/blob/master/public/images/AddTourInfo2.png "Add Tour Info Option 2")
 
-> With “*Tour Info*”s we can add multiple pages of information for the tour (that are not part of stops). These will appear as a menu on the main page. These can include an About page, or any other information you want to share overall.
+> As we said, with “*Tour Info*”s we can add multiple pages of information for the tour (that are not part of stops). These will appear as a menu on the main page. These can include an About page, or any other information you want to share overall.
+
+##### The Home, "info", and star icons below are the “*Tour Info*”s menu on the Emory Tour site.
 
 ![Tour Info Menu]( https://github.com/jcmundy/embertestapp/blob/master/public/images/TourInfosMenu.png "Tour Info Menu")
 
-> The Home, "info", and star icons are the “*Tour Info*”s menu.
+##### Add Tour Info will bring up this form.
 
 ![Add Tour Info2]( https://github.com/jcmundy/embertestapp/blob/master/public/images/AddTourInfo.png "New Tour Info")
 
