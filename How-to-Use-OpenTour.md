@@ -49,7 +49,11 @@ Once you have completed these steps,  click “**Save**”  at the bottom of the
 
 ### Or, you can return to the “*Home*” page by the link on the top left and select the “*Tour Info*” page.
 
+##### The “*Home*” link is on the left (see below).
+
 ![Back to Home]( https://github.com/jcmundy/embertestapp/blob/master/public/images/BacktoHome.png "Back Home")
+
+##### Once on the “*Home*” page, choose the “*Tour Info*” page.
 
 ![To Tour Info]( https://github.com/jcmundy/embertestapp/blob/master/public/images/WherePages.png "Select Tour Info")
 
