@@ -57,7 +57,7 @@ Once you have completed these steps,  click “**Save**”  at the bottom of the
 
 ![To Tour Info]( https://github.com/jcmundy/embertestapp/blob/master/public/images/WherePages.png "Select Tour Info")
 
-### For this option, select the “*Tour Info*” page, and then the *+ Add Tour Info* button.
+### For this option, once you select the “*Tour Info*” page, then select the *+ Add Tour Info* button.
 
 ![Tour Info Add New]( https://github.com/jcmundy/embertestapp/blob/master/public/images/AddTourInfo2.png "Add Tour Info Option 2")
 
