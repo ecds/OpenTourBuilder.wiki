@@ -43,6 +43,8 @@ Once you have completed these steps,  click “**Save**”  at the bottom of the
 
 ![Add Tour Info]( https://github.com/jcmundy/embertestapp/blob/master/public/images/AddTour_TourStopsInfos.png "New Tour Info or Stops")
 
+##### This will bring up the following form.
+
 ![Add Tour Info2]( https://github.com/jcmundy/embertestapp/blob/master/public/images/AddTourInfo.png "New Tour Info")
 
 ### Or, you can return to the “*Home*” page by the link on the top left and select the “*Tour Info*” page.
