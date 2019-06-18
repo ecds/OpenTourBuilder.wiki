@@ -1,4 +1,4 @@
-# OpenTourBuilder Installer
+# OpenTourBuilder v. 2.0 Installer
 
 ### This information is taken from the [README.md](https://github.com/ecds/OpenTourBuilder/blob/master/README.md).
 
