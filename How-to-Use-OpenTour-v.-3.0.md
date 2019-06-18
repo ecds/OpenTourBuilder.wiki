@@ -3,7 +3,14 @@ Updated June 18, 2019.
 
 For installation instructions for v. 3.0, see the [README.md](https://github.com/ecds/OpenTourBuilder/blob/develop/README.md). This is an overview using OpenTour v. 3.0 for your projects. It assumes you already have OpenTour v. 3.0 set up on your system or have access to an installation and have a url ready.
 
-### 1. How to log in. This manual uses Emory University’s installation of OpenTour v. 3.0 as an example [(Read more about ECDS's OpenTour.)](http://digitalscholarship.emory.edu/projects/software/open-tour.html "ECDS OpenTour"). 
+## Contents:
+### 1. [How to Log in](https://github.com/ecds/OpenTourBuilder/wiki/How-to-Use-OpenTour-v.-3.0#1-how-to-log-in-this-manual-uses-emory-universitys-installation-of-opentour-v-30-as-an-example-read-more-about-ecdss-opentour "log in")
+### 2. [How to Create a Tour](https://github.com/ecds/OpenTourBuilder/wiki/How-to-Use-OpenTour-v.-3.0#2-how-to-create-a-tour "Create a Tour")
+### 3. [How to Add Tour Stops](https://github.com/ecds/OpenTourBuilder/wiki/How-to-Use-OpenTour-v.-3.0#3-how-to-add-tour-stops "Tour Stops")
+### 4. [How to Add Tour Pages](https://github.com/ecds/OpenTourBuilder/wiki/How-to-Use-OpenTour-v.-3.0#4-how-to-add-tour-pages "Add Tour Pages")
+### 5. [Additional How-To Information](https://github.com/ecds/OpenTourBuilder/wiki/How-to-Use-OpenTour-v.-3.0#5-additional-how-to-information "Additional How-To")
+
+### 1. How to Log in. This manual uses Emory University’s installation of OpenTour v. 3.0 as an example [(Read more about ECDS's OpenTour.)](http://digitalscholarship.emory.edu/projects/software/open-tour.html "ECDS OpenTour"). 
 ####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a.	Go to your url + `/admin`, for Emory that is [http://opentour.emory.edu/admin](http://opentour.emory.edu/admin)
 ####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b.	Log in using your gmail account (that was set up as a user for this tour) by clicking the Red G button and logging into gmail, or your Facebook account (that was set up as a user) by clicking on the Blue F button and logging into Facebook.
  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i.	**Note:** this will also log you into gmail/Facebook on this browser. If you go to your mail, google, youtube, etc., you will see that. So, you may want to go log out of gmail after you finish working on the tour.
@@ -12,7 +19,7 @@ For installation instructions for v. 3.0, see the [README.md](https://github.com
 
 ![Login Screen](https://github.com/jcmundy/embertestapp/raw/master/public/images/loginpage_v3.png "Login Screen")
 
-### 2. How to create a tour.
+### 2. How to Create a Tour.
 ####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a.	After you log in, you may have to enter the admin URL again (your url + `admin/`). For Emory [http://opentour.emory.edu/admin](http://opentour.emory.edu/admin).
 ####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b.	Once you are logged-in, go to your “Tour Site”.  All your work will stay within your named Tour Site. The name of your tour site will also be the URL to which visitors will go.  Do NOT try to create a new tour outside of your tour site. Do NOT try to create a tour from the main admin page before clicking on your tour site.
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i.	E.g. *http://opentour.emory.edu/tour-site-name/* will be the URL for tours created in the tour site called “Tour Site Name”. 
@@ -55,7 +62,7 @@ For installation instructions for v. 3.0, see the [README.md](https://github.com
 ####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;k.	Now that you have entered all the data and media for the tour’s landing page, you can save your work and preview.  You can also move on to adding stops.  In either case, save your work by clicking “Save” at the bottom of the page to save the tour.
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i.	**Note:** Some actions, like adding media or reordering media, automatically save the tour.  It is always best to click “Save” after any work, but keep in mind that not clicking “Save” does not mean that your changes have been undone.  Always check the public tour page after working. 
 
-### 3. How to add Tour Stops: 
+### 3. How to Add Tour Stops: 
 ####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a.	Click “New Stop”.  You will be presented with a blank stop form.
 
 ![New Stop Menu](https://github.com/jcmundy/embertestapp/blob/master/public/images/NewStop.png "Click New Stop for the Menu")
