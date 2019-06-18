@@ -3,7 +3,7 @@ Updated June 18, 2019.
 
 For installation instructions for v. 3.0, see the [README.md](https://github.com/ecds/OpenTourBuilder/blob/develop/README.md). This is an overview using OpenTour v. 3.0 for your projects. It assumes you already have OpenTour v. 3.0 set up on your system or have access to an installation and have a url ready.
 
-### 1. How to log in. This manual uses Emory University’s installation of OpenTour v. 3.0 as an example [ECDS OpenTour](http://digitalscholarship.emory.edu/projects/software/open-tour.html "ECDS OpenTour"). 
+### 1. How to log in. This manual uses Emory University’s installation of OpenTour v. 3.0 as an example [(Read more about ECDS's OpenTour.)](http://digitalscholarship.emory.edu/projects/software/open-tour.html "ECDS OpenTour"). 
 ####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a.	Go to your url + `/admin`, for Emory that is [http://opentour.emory.edu/admin](http://opentour.emory.edu/admin)
 ####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b.	Log in using your gmail account (that was set up as a user for this tour) by clicking the Red G button and logging into gmail, or your Facebook account (that was set up as a user) by clicking on the Blue F button and logging into Facebook.
  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i.	**Note:** this will also log you into gmail/Facebook on this browser. If you go to your mail, google, youtube, etc., you will see that. So, you may want to go log out of gmail after you finish working on the tour.
