@@ -10,6 +10,8 @@ For installation instructions for v. 3.0, see the [README.md](https://github.com
 ### 4. [How to Add Tour Pages](https://github.com/ecds/OpenTourBuilder/wiki/How-to-Use-OpenTour-v.-3.0#4-how-to-add-tour-pages "Add Tour Pages")
 ### 5. [Additional How-To Information](https://github.com/ecds/OpenTourBuilder/wiki/How-to-Use-OpenTour-v.-3.0#5-additional-how-to-information "Additional How-To")
 
+***
+
 ### 1. How to Log in. This manual uses Emory University’s installation of OpenTour v. 3.0 as an example [(Read more about ECDS's OpenTour.)](http://digitalscholarship.emory.edu/projects/software/open-tour.html "ECDS OpenTour"). 
 ####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a.	Go to your url + `/admin`, for Emory that is [http://opentour.emory.edu/admin](http://opentour.emory.edu/admin)
 ####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b.	Log in using your gmail account (that was set up as a user for this tour) by clicking the Red G button and logging into gmail, or your Facebook account (that was set up as a user) by clicking on the Blue F button and logging into Facebook.
