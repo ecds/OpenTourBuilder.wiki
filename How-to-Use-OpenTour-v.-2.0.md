@@ -1,6 +1,6 @@
-# OpenTour Manual
+# OpenTour v. 2.0 Manual
 
-For installation instructions, see the [README.md](https://github.com/ecds/OpenTourBuilder/blob/master/README.md). This is an overview using OpenTour for your projects. It assumes you already have OpenTour set up on your system and have a url ready.
+For installation instructions for v. 2.0, see the [README.md](https://github.com/ecds/OpenTourBuilder/blob/master/README.md). This is an overview using OpenTour v. 2.0 for your projects. It assumes you already have OpenTour v. 2.0 set up on your system and have a url ready.
 
 ### 1. Access your main administration page using the *login page*. This manual uses Emory University’s Campus Tour as an example. The login page looks like this:
 
