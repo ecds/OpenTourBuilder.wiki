@@ -4,11 +4,11 @@ Updated June 18, 2019.
 For installation instructions for v. 3.0, see the [README.md](https://github.com/ecds/OpenTourBuilder/blob/develop/README.md). This is an overview using OpenTour v. 3.0 for your projects. It assumes you already have OpenTour v. 3.0 set up on your system or have access to an installation and have a url ready.
 
 ## Contents:
-### 1. [How to Log in](https://github.com/ecds/OpenTourBuilder/wiki/How-to-Use-OpenTour-v.-3.0#1-how-to-log-in-this-manual-uses-emory-universitys-installation-of-opentour-v-30-as-an-example-read-more-about-ecdss-opentour "log in")
-### 2. [How to Create a Tour](https://github.com/ecds/OpenTourBuilder/wiki/How-to-Use-OpenTour-v.-3.0#2-how-to-create-a-tour "Create a Tour")
-### 3. [How to Add Tour Stops](https://github.com/ecds/OpenTourBuilder/wiki/How-to-Use-OpenTour-v.-3.0#3-how-to-add-tour-stops "Tour Stops")
-### 4. [How to Add Tour Pages](https://github.com/ecds/OpenTourBuilder/wiki/How-to-Use-OpenTour-v.-3.0#4-how-to-add-tour-pages "Add Tour Pages")
-### 5. [Additional How-To Information](https://github.com/ecds/OpenTourBuilder/wiki/How-to-Use-OpenTour-v.-3.0#5-additional-how-to-information "Additional How-To")
+### 1. [Log in](https://github.com/ecds/OpenTourBuilder/wiki/How-to-Use-OpenTour-v.-3.0#1-how-to-log-in-this-manual-uses-emory-universitys-installation-of-opentour-v-30-as-an-example-read-more-about-ecdss-opentour "log in")
+### 2. [Create a Tour](https://github.com/ecds/OpenTourBuilder/wiki/How-to-Use-OpenTour-v.-3.0#2-how-to-create-a-tour "Create a Tour")
+### 3. [Add Tour Stops](https://github.com/ecds/OpenTourBuilder/wiki/How-to-Use-OpenTour-v.-3.0#3-how-to-add-tour-stops "Tour Stops")
+### 4. [Add Tour Pages](https://github.com/ecds/OpenTourBuilder/wiki/How-to-Use-OpenTour-v.-3.0#4-how-to-add-tour-pages "Add Tour Pages")
+### 5. [How-To Information](https://github.com/ecds/OpenTourBuilder/wiki/How-to-Use-OpenTour-v.-3.0#5-additional-how-to-information "Additional How-To")
 
 ***
 
