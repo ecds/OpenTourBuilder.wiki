@@ -9,6 +9,7 @@ For installation instructions for v. 3.0, see the [README.md](https://github.com
 ### 3. [Add Tour Stops](https://github.com/ecds/OpenTourBuilder/wiki/How-to-Use-OpenTour-v.-3.0#3-how-to-add-tour-stops "Tour Stops")
 ### 4. [Add Tour Pages](https://github.com/ecds/OpenTourBuilder/wiki/How-to-Use-OpenTour-v.-3.0#4-how-to-add-tour-pages "Add Tour Pages")
 ### 5. [How-To Information](https://github.com/ecds/OpenTourBuilder/wiki/How-to-Use-OpenTour-v.-3.0#5-additional-how-to-information "Additional How-To")
+### 6. [Using OpenTour](https://github.com/ecds/OpenTourBuilder/wiki/How-to-Use-OpenTour-v.-3.0/_edit#6-using-an-opentour-tour "Using OpenTour")
 
 ***
 
@@ -125,3 +126,8 @@ For installation instructions for v. 3.0, see the [README.md](https://github.com
 
 ![Example Timeline](https://github.com/jcmundy/embertestapp/blob/master/public/images/ExampleTimeline.png  "Example Knightlab Timeline")<br/>
 Example timeline using ‘background’ field and short text. You can see more on how to create a simple timeline.js timeline at: https://timeline.knightlab.com/ 
+
+### 6. Using an OpenTour Tour:
+####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a.	Map directions are provided using Google maps, and a user can get directions from their current location to the desired map stop.  To do this, make sure that the phone is set to allow location access for the mobile browser.  Then go to the Menu of the tour on the top left.  Click both toggles to allow the app location access, which should turn them green.  
+
+![Toggles](https://github.com/jcmundy/embertestapp/blob/master/public/images/LocationToggles.png  "Menu with toggles")<br/>
