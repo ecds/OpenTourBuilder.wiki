@@ -9,7 +9,7 @@ For installation instructions for v. 3.0, see the [README.md](https://github.com
 ### 3. [Add Tour Stops](https://github.com/ecds/OpenTourBuilder/wiki/How-to-Use-OpenTour-v.-3.0#3-how-to-add-tour-stops "Tour Stops")
 ### 4. [Add Tour Pages](https://github.com/ecds/OpenTourBuilder/wiki/How-to-Use-OpenTour-v.-3.0#4-how-to-add-tour-pages "Add Tour Pages")
 ### 5. [How-To Information](https://github.com/ecds/OpenTourBuilder/wiki/How-to-Use-OpenTour-v.-3.0#5-additional-how-to-information "Additional How-To")
-### 6. [Using OpenTour](https://github.com/ecds/OpenTourBuilder/wiki/How-to-Use-OpenTour-v.-3.0/_edit#6-using-an-opentour-tour "Using OpenTour")
+### 6. [Using OpenTour](https://github.com/ecds/OpenTourBuilder/wiki/How-to-Use-OpenTour-v.-3.0#6-using-an-opentour-tour "Using OpenTour")
 
 ***
 
