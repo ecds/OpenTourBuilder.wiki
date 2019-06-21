@@ -128,6 +128,8 @@ For installation instructions for v. 3.0, see the [README.md](https://github.com
 Example timeline using ‘background’ field and short text. You can see more on how to create a simple timeline.js timeline at: https://timeline.knightlab.com/ 
 
 ### 6. Using an OpenTour Tour:
-####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a.	Map directions are provided using Google maps, and a user can get directions from their current location to the desired map stop.  To do this, make sure that the phone is set to allow location access for the mobile browser.  Then go to the Menu of the tour on the top left.  Click both toggles to allow the app location access, which should turn them green.  
+####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a.	Map directions are provided using Google maps, and a user can get directions from their current location to the desired map stop.  
+####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b.	To do this, make sure that the phone is set to allow location access for the mobile browser.  
+####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;c.	Then go to the Menu of the tour on the top left.  Click both toggles to allow the app location access, which should turn them green.  
 
 ![Toggles](https://github.com/jcmundy/embertestapp/blob/master/public/images/LocationToggles.png  "Menu with toggles")<br/>
