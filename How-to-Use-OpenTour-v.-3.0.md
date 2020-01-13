@@ -1,5 +1,5 @@
 # OpenTour v. 3.0 Manual
-Updated July 3, 2019.
+Updated January 13, 2020.
 
 For installation instructions for v. 3.0, see the [README.md](https://github.com/ecds/OpenTourBuilder/blob/develop/README.md). This is an overview using OpenTour v. 3.0 for your projects. It assumes you already have OpenTour v. 3.0 set up on your system or have access to an installation and have a url ready.
 
@@ -45,16 +45,23 @@ For installation instructions for v. 3.0, see the [README.md](https://github.com
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;iii.	**Note:** After entering your tour description, add a couple of carriage returns (hit enter a couple of times) to leave some white space after your paragraph-text. This will make reading your tour text easier on a mobile device. 
 ####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;h.	Next, the “Tour Meta Description” is the text that would show up if someone found your tour by means of a search engine like google.  It can be the same as the tour description or shorter and simpler.
 ####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i.	The Travel Modes section allows you to select which of Google’s travel modes you want your users to see when they are getting directions.<br/>
+
+![Tour Modes](https://github.com/jcmundy/embertestapp/blob/master/public/images/travel_modes1.png "Tour Modes")
+
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i.	The options are Walking, Bicycling, Driving, and Transit. In many cases you may want to only show users a couple of relevant options, instead of all four. On the front end they will be able to choose between whichever of these four modes you enable.  Enable a mode by checking the check-box (square) to its right, under the Enable column. <br/>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii.	In this section you also set the default mode, which shows up without user interaction for all your tour stops. To choose a default mode, check the radio button (circle) to the right of the mode, in the Default column.
 
-![Add Media](https://github.com/jcmundy/embertestapp/blob/master/public/images/travel_modes.png "Tour Modes")
+![Mobile Themes](https://github.com/jcmundy/embertestapp/blob/master/public/images/themes.png "Mobile Themes")
 
-####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;j.	Then a small dropdown menu allows you to select which of Google’s basemaps you want your users to see.  The options are roadmap, satellite, hybrid, and terrain. This sets the basemap for all the tour screens.
+####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;j.	Then an array of buttons allows you to select which of OpenTour’s color themes you want your users to see during mobile view. There are a variety of options to coordinate with different tours. Choose one theme for the entire tour by clicking on the icon of that color set (menu and highlighted button colors). This sets the tour color theme for all the tour screens in mobile view.
+
+![Base Maps](https://github.com/jcmundy/embertestapp/blob/master/public/images/travel_modes2.png "Base Maps")
+
+####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;k.	Then a small dropdown menu allows you to select which of Google’s basemaps you want your users to see.  The options are roadmap, satellite, hybrid, and terrain. This sets the basemap for all the tour screens.
 
 ![Add Media](https://github.com/jcmundy/embertestapp/blob/master/public/images/AddMedia.png "Add Media")
 
-####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;k.	Below this, the final section of your main tour page is the media section.  Your options are “Video” and “Upload an Image”.  All images, and videos, that you upload will appear in a slider at the top of your main tour page.  You can upload as many as you want with the understanding that it needs to be a reasonable number for a visitor to scroll through. 
+####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;l.	Below this, the final section of your main tour page is the media section.  Your options are “Video” and “Upload an Image”.  All images, and videos, that you upload will appear in a slider at the top of your main tour page.  You can upload as many as you want with the understanding that it needs to be a reasonable number for a visitor to scroll through. 
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i.	Video – To add a video, you need to link the video from Vimeo or Youtube.  Add the video’s share link to the “Add video code….” line.  Once you have pasted or typed in the link, you should see the image of the video and the button “Yes! Add this Video” below it.  Click that video to add the video as a media item to your Tour’s home page.  Replace the link if the wrong video appears.  If a video does not appear, and the button does not show up, the link is not correct, or the video is hosted on an unsupported platform.
 
 ![Youtube Video](https://github.com/jcmundy/embertestapp/blob/master/public/images/YoutubeVideo.png "Videos")
@@ -68,7 +75,7 @@ For installation instructions for v. 3.0, see the [README.md](https://github.com
 
 ![Media Caption](https://github.com/jcmundy/embertestapp/blob/master/public/images/MediaCaption.png "Add media captions to images and videos")
 
-####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;l.	Now that you have entered all the data and media for the tour’s landing page, you can save your work and preview.  You can also move on to adding stops.  In either case, save your work by clicking “Save” at the bottom of the page to save the tour.
+####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;m.	Now that you have entered all the data and media for the tour’s landing page, you can save your work and preview.  You can also move on to adding stops.  In either case, save your work by clicking “Save” at the bottom of the page to save the tour.
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i.	**Note:** Some actions, like adding media or reordering media, automatically save the tour.  It is always best to click “Save” after any work, but keep in mind that not clicking “Save” does not mean that your changes have been undone.  Always check the public tour page after working. 
 
 ### 3. How to Add Tour Stops: 
