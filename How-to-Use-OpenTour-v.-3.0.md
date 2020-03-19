@@ -1,5 +1,5 @@
 # OpenTour v. 3.0 Manual
-Updated January 13, 2020.
+Updated March 19, 2020.
 
 For installation instructions for v. 3.0, see the [README.md](https://github.com/ecds/OpenTourBuilder/blob/develop/README.md). This is an overview using OpenTour v. 3.0 for your projects. It assumes you already have OpenTour v. 3.0 set up on your system or have access to an installation and have a url ready.
 
@@ -21,6 +21,10 @@ For installation instructions for v. 3.0, see the [README.md](https://github.com
 ####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;d.      The login page looks like this:
 
 ![Login Screen](https://github.com/jcmundy/embertestapp/raw/master/public/images/loginpage_v3.png "Login Screen")
+
+####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;e.      Once logged in you will periodically see (?) icons with help text. Hover over a (?) icon to reveal help text on the related buttons and elements.
+
+![Help Text example - Help Text for Publish Button](https://github.com/jcmundy/embertestapp/raw/master/public/images/help_text.png "Help Text Example")
 
 ### 2. How to Create a Tour.
 ####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a.	After you log in, you may have to enter the admin URL again (your url + `admin/`). For Emory [http://opentour.emory.edu/admin](http://opentour.emory.edu/admin).
