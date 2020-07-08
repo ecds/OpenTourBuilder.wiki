@@ -14,7 +14,7 @@ For installation instructions for v. 3.0, see the [README.md](https://github.com
 ***
 
 ### 1. How to Log in. This manual uses Emory University’s installation of OpenTour v. 3.0 as an example [(Read more about ECDS's OpenTour.)](http://digitalscholarship.emory.edu/projects/software/open-tour.html "ECDS OpenTour"). 
-####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a.	Go to your url + `/admin`, for Emory that is [http://opentour.emory.edu/admin](http://opentour.emory.edu/admin). If you are logging into an Emory hosted tour site, log into https://opentour.emory.edu/admin/<your-tour-site-name>. 
+####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a.	Go to your url + `/admin`, for Emory that is [http://opentour.emory.edu/admin](http://opentour.emory.edu/admin). If you are logging into an Emory hosted tour site, log into https://opentour.emory.edu/admin/your-tour-site-name. 
 ####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b.	Log in using your gmail account (that was set up as a user for this tour) by clicking the Red G button and logging into gmail, or your Facebook account (that was set up as a user) by clicking on the Blue F button and logging into Facebook.
  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i.	**Note:** this will also log you into gmail/Facebook on this browser. If you go to your mail, google, youtube, etc., you will see that. So, you may want to go log out of gmail after you finish working on the tour.
 ####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;c.	*Note:* If you are already logged into gmail or facebook on another tab in your browser through a different account, you may get an error when you try to log in.  Log out of gmail/facebook before logging into OpenTour.
