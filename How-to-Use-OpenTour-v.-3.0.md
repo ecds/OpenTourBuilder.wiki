@@ -17,7 +17,7 @@ For installation instructions for v. 3.0, see the [README.md](https://github.com
 ####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a.	Go to your url + `/admin`, for Emory that is [http://opentour.emory.edu/admin](http://opentour.emory.edu/admin)
 ####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b.	Log in using your gmail account (that was set up as a user for this tour) by clicking the Red G button and logging into gmail, or your Facebook account (that was set up as a user) by clicking on the Blue F button and logging into Facebook.
  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i.	**Note:** this will also log you into gmail/Facebook on this browser. If you go to your mail, google, youtube, etc., you will see that. So, you may want to go log out of gmail after you finish working on the tour.
-####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;c.	*Note:* If you are already logged into gmail or facebook on another tab in your browser through a different account, you will get an error when you try to log in.  Log out of gmail/facebook before logging into OpenTour.
+####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;c.	*Note:* If you are already logged into gmail or facebook on another tab in your browser through a different account, you may get an error when you try to log in.  Log out of gmail/facebook before logging into OpenTour.
 ####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;d.      The login page looks like this:
 
 ![Login Screen](https://github.com/jcmundy/embertestapp/raw/master/public/images/loginpage_v3.png "Login Screen")
