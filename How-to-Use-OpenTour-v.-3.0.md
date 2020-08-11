@@ -3,6 +3,8 @@ Updated March 19, 2020.
 
 For installation instructions for v. 3.0, see the [README.md](https://github.com/ecds/OpenTourBuilder/blob/develop/README.md). This is an overview using OpenTour v. 3.0 for your projects. It assumes you already have OpenTour v. 3.0 set up on your system or have access to an installation and have a url ready.
 
+If you want to use OpenTour, you can find out more [here](http://digitalscholarship.emory.edu/projects/software/open-tour.html) or read about teaching with the OpenTour app [on the ECDS blog](https://scholarblogs.emory.edu/ecds/ecds-resources-feature-opentour/) and find out how to apply for help in getting your own site.
+
 ## Contents:
 ### 1. [Log in](https://github.com/ecds/OpenTourBuilder/wiki/How-to-Use-OpenTour-v.-3.0#1-how-to-log-in-this-manual-uses-emory-universitys-installation-of-opentour-v-30-as-an-example-read-more-about-ecdss-opentour "log in")
 ### 2. [Create a Tour](https://github.com/ecds/OpenTourBuilder/wiki/How-to-Use-OpenTour-v.-3.0#2-how-to-create-a-tour "Create a Tour")
