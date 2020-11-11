@@ -32,6 +32,7 @@ If you want to use OpenTour, you can find out more [here](http://digitalscholars
 ####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a.	After you log in, you may have to enter the admin URL again (your url + `admin/`). For Emory [http://opentour.emory.edu/admin](http://opentour.emory.edu/admin).
 ####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b.	Once you are logged-in, go to your “Tour Site”.  All your work will stay within your named Tour Site. The name of your tour site will also be the URL to which visitors will go.  Do NOT try to create a new tour outside of your tour site. Do NOT try to create a tour from the main admin page before clicking on your tour site.
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i.	E.g. *http://opentour.emory.edu/tour-site-name/* will be the URL for tours created in the tour site called “Tour Site Name”. 
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii.	The name of your tour site should fit on one line on a mobile phone for best legibility. This will be under 25 characters on most mobile phones and we recommend around 22 characters or shorter. 
 
 ![Click on Tour Site](https://github.com/jcmundy/embertestapp/blob/master/public/images/ClickOnTourSite.png "Click on your Tour Site")
 
@@ -43,7 +44,7 @@ If you want to use OpenTour, you can find out more [here](http://digitalscholars
 
 ![New Tour Menu](https://github.com/jcmundy/embertestapp/blob/master/public/images/NewTourMenu.png "This Brings up the New Tour Menu")
 
-####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;e.	To begin creating your tour, enter your Tour Title.  Keep in mind that it should be short and clear.  It needs to fit on the width of a mobile phone, which limits the number of descriptive words you can use.
+####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;e.	To begin creating your tour, enter your Tour Title.  Keep in mind that it should be short and clear.  It needs to fit on the width of a mobile phone, which limits the number of descriptive words you can use. The maximum number of characters is 38, which in some cases may be too long. We recommend keeping your tour title to around 30 characters or less.
 ####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;f.	Below “Tour Title” you will see the word “publish” and a checkbox.  Do not select this checkbox until you are certain you want the tour to be publicly visible.  You can continue to work on the tour, edit it, and see what it looks like, at any point when you are logged into the site, even before it is published.
 ####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;g.	The next field is your “Tour Description.” Your “Tour Description” can be longer than your Title.  This field can include a text description. It should not be too long, as again it needs to be read on a mobile phone screen, however, scrolling allows for a few paragraphs.  This section introduces your tour and its purpose.  The text is entered in a basic wysiwyg editor (like working in a basic text editor). 
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i.	The “html” button `[</>]` allows you to iframe content if needed or minimally change styles.<br/>
