@@ -1,5 +1,5 @@
 # OpenTour v. 3.0 Manual
-Updated March 19, 2020.
+Updated March 18, 2021.
 
 For installation instructions for v. 3.0, see the [README.md](https://github.com/ecds/OpenTourBuilder/blob/develop/README.md). This is an overview using OpenTour v. 3.0 for your projects. It assumes you already have OpenTour v. 3.0 set up on your system or have access to an installation and have a url ready.
 
@@ -47,7 +47,7 @@ If you want to use OpenTour, you can find out more [here](http://digitalscholars
 ####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;e.	To begin creating your tour, enter your Tour Title.  Keep in mind that it should be short and clear.  It needs to fit on the width of a mobile phone, which limits the number of descriptive words you can use. The maximum number of characters is 38, which in some cases may be too long. We recommend keeping your tour title to around 30 characters or less.
 ####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;f.	Below “Tour Title” you will see the word “publish” and a checkbox.  Do not select this checkbox until you are certain you want the tour to be publicly visible.  You can continue to work on the tour, edit it, and see what it looks like, at any point when you are logged into the site, even before it is published.
 ####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;g.	The next field is your “Tour Description.” Your “Tour Description” can be longer than your Title.  This field can include a text description. It should not be too long, as again it needs to be read on a mobile phone screen, however, scrolling allows for a few paragraphs.  This section introduces your tour and its purpose.  The text is entered in a basic wysiwyg editor (like working in a basic text editor). 
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i.	The “html” button `[</>]` allows you to iframe content if needed or minimally change styles.<br/>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i.	The “html” button `[</>]` allows you to iframe content if needed or minimally change styles. Go to [How-To Information](https://github.com/ecds/OpenTourBuilder/wiki/How-to-Use-OpenTour-v.-3.0#5-additional-how-to-information "Additional How-To") for how to use iframes.<br/>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii.	There are also other helpers for **bold text**, *italics*, underline, strike-through, lists, and adding external or internal links with the chain/link icon.<br/>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;iii.	**Note:** After entering your tour description, add a couple of carriage returns (hit enter a couple of times) to leave some white space after your paragraph-text. This will make reading your tour text easier on a mobile device. 
 ####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;h.	Next, the “Tour Meta Description” is the text that would show up if someone found your tour by means of a search engine like google.  It can be the same as the tour description or shorter and simpler.
@@ -94,7 +94,7 @@ If you want to use OpenTour, you can find out more [here](http://digitalscholars
 ####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;c.	First, you can add the “Stop Title” and “Stop Description.”  
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i.	These function the same as they do on the landing page.  The title should be short enough to fit on a mobile phone. <br/>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii.	**Note:** Make sure the stop name is unique.  It also serves as the slug for the URL for the stop, so do not choose “Stop 1” or “Start” if you might use that in another tour.<br/>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;iii.	The Description field has the same basic text editor.  You can use the “html” button `[</>]` for any iframe or basic style changes that you want to show up on the stop page.<br/>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;iii.	The Description field has the same basic text editor.  You can use the “html” button `[</>]` for any iframe or basic style changes that you want to show up on the stop page. Go to [How-To Information](https://github.com/ecds/OpenTourBuilder/wiki/How-to-Use-OpenTour-v.-3.0#5-additional-how-to-information "Additional How-To") for how to use iframes.<br/>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;iv.	**Note:** It is recommended that you not copy-paste in text directly from Microsoft Word. Word saves its text with complicated html, which will also be pasted unnecessarily into the page. Try pasting the text that you have written up in Word or Google Docs into a plain text editor and then copy-paste into the tour from there.<br/>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;v.	While you can include images in the Description field (text editor) through the “html” button `[</>]` or through pasting from Word, it is recommended that you put images into your stop through the Manage Media portion of the tour stop (see [i. below](https://github.com/ecds/OpenTourBuilder/wiki/How-to-Use-OpenTour-v.-3.0#imanage-media "Manage Media")). This section will add the images to the slider at the top of each stop and will size them correctly by default for different viewers.<br/>
 ####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;d.	Add the Stop Meta Description.  This is the description that will be visible if you share a stop on social media.
@@ -139,9 +139,13 @@ If you want to use OpenTour, you can find out more [here](http://digitalscholars
 ####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;e.	Click SAVE at the bottom of the Page menu, and then the bottom of the overall tour page.
 
 ### 5. Additional "how-to" information:
-####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a.	For an OpenTour Timeline.js timeline:
+####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a.	For any iframe in OpenTour:
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i.	If you want to include an iframe of an external feature on a stop or page related to your tour stop, you can do so in a page, the main tour page, or in an individual stop by using the html button `[</>]` and pasting in the iframe code.<br/>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii.	The iframe settings must be `<iframe src="<Url>" style="width:45vmax;"></iframe>` with any other specifications you need included. The `<Url>` is the url to your particular page being iframed. The `style="width: 45vmax;"` <strong>MUST</strong> be included so that the view shows in the correct ratios on screen.<br/>
+
+####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b.	For an OpenTour Timeline.js timeline:
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i.	If you want to include an interactive timeline of events related to your tour, you can do so in a page, the main tour page, or in an individual stop by using the html button `[</>]` and iframing in a timeline.js tour.<br/>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii.	The iframe settings must be “width=100%” and height=“350px” so that it will load and be visible on a mobile phone screen.<br/>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii.	The iframe settings must be “width=100%” and height=“350px” so that it will load and be visible on a mobile phone screen. The additional setting `style="width: 45vmax;"` must be included so that the view shows in the correct ratios on full screen.<br/>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;iii.	The “Headline” field needs to have circa 22 characters/letters or less (including spaces), more than that will break lines and make the timeline much less legible.  <br/>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;iv.	The “Text” field is easiest to read with one line of circa 40 characters/letters, but the user can scroll if you want to include more text. In that case you may want to add a warning to the “Stop” or “Page” description field in your OpenTour that the user will need to scroll in the timeline.<br/>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;v.	The “Media” field in the timeline will show up BELOW the text entered, so will require scrolling by the user.  Therefore, using the “Background” field for an image will be cleaner and more legible.<br/>
@@ -149,6 +153,14 @@ If you want to use OpenTour, you can find out more [here](http://digitalscholars
 
 ![Example Timeline](https://github.com/jcmundy/embertestapp/blob/master/public/images/ExampleTimeline.png  "Example Knightlab Timeline")<br/>
 Example timeline using ‘background’ field and short text. You can see more on how to create a simple timeline.js timeline at: https://timeline.knightlab.com/ 
+
+####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;c.	For a Matterport 3d view in OpenTour:
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i.	If you want to include an interactive 3d Matterport scan of a stop related to your tour stop, you can do so in a page, the main tour page, or in an individual stop by using the html button `[</>]` and iframing in the Matterport tour link.<br/>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii.	The iframe settings must be `<iframe src="<matterport Url>" style="width:45vmax;"></iframe>` where the `<matterport Url>` is the url to your particular 3d view. The `style="width: 45vmax;"` must be included so that the view shows in the correct ratios on screen.<br/> 
+
+####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;d.	For Soundcloud audio in OpenTour:
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i.	If you want to include an audio clip related to your tour stop or tour, you can do so in a page, the main tour page, or in an individual stop by using the html button `[</>]` and iframing in the particular clip from Soundcloud.<br/>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii.	The iframe settings must be `<iframe src="<soundcloud Url>" style="width:45vmax;"></iframe>` where the `<soundcloud Url>` is the url to your particular audio clip. The `style="width: 45vmax;"` must be included so that the view shows in the correct ratios on screen.<br/> 
 
 ### 6. Using an OpenTour Tour:
 ####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a.	Map directions are provided using Google maps, and a user can get directions from their current location to the desired map stop.  
