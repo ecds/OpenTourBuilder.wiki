@@ -1,5 +1,5 @@
 # OpenTour v. 3.0 Manual
-Updated March 18, 2021.
+Updated August 11, 2021.
 
 For installation instructions for v. 3.0, see the [README.md](https://github.com/ecds/OpenTourBuilder/blob/develop/README.md). This is an overview using OpenTour v. 3.0 for your projects. It assumes you already have OpenTour v. 3.0 set up on your system or have access to an installation and have a url ready.
 
@@ -125,6 +125,9 @@ If you want to use OpenTour, you can find out more [here](http://digitalscholars
 ####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;j.	Click the “SAVE” button at the bottom of the STOP to save the stop data.
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i.	**NOTE:** You MUST save the stop with the stop’s Save button to save edited data. The overall page Save button will not save changes to the stop text.<br/>
 ####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;k.	Add more stops and then click “Save” at the bottom of the overall tour page.
+####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;l.	You can reorder your stops, and they will renumber automatically. Click on the stop whose position you want to change, and holding down the mouse button, drag it above or below the stop that you want it to go before or after. For example in the sample image below, you can click on stop 6 and drag it above stop 5. This will automatically renumber stop 6 to stop 5.<br/>
+
+![Reordering a stop](https://raw.githubusercontent.com/jcmundy/embertestapp/master/public/images/Reordering_stops_otb.png "Reordering a stop")
 
 ### 4. How to Add Tour Pages:
 
