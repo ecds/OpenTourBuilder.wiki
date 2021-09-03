@@ -1,5 +1,5 @@
 # OpenTour v. 3.0 Manual
-Updated August 11, 2021.
+Updated September 3, 2021.
 
 For installation instructions for v. 3.0, see the [README.md](https://github.com/ecds/OpenTourBuilder/blob/develop/README.md). This is an overview using OpenTour v. 3.0 for your projects. It assumes you already have OpenTour v. 3.0 set up on your system or have access to an installation and have a url ready.
 
@@ -28,13 +28,20 @@ If you want to use OpenTour, you can find out more [here](http://digitalscholars
 
 ![Help Text example - Help Text for Publish Button](https://github.com/jcmundy/embertestapp/raw/master/public/images/help_text.png "Help Text Example")
 
+####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;f.	**LOGIN NOTE:** After you log in, if the page does not automatically refresh, you may have to enter the admin URL again (your url + `admin/`) to get the admin. For Emory [http://opentour.emory.edu/admin](http://opentour.emory.edu/admin).
+####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;g.	**LOGIN NOTE:** The first time you log in you will see the admin message *You have not been added to any tour sites. Please contact an administrator.* Once you are added to a tour site, you will see your tour site name in this location. 
+####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;h.	**COMMON ISSUE:** If you log in and find this message (see image below) instead of your tour site, when you have previously had access to a tour site, please first check that you logged in with the correct gmail or facebook account. Your OpenTour tour site permissions are tied to the specific email address you use to log in, and if you use a different email account, you will not be able to access your tour site. 
+
+![No tour sites](https://github.com/jcmundy/embertestapp/raw/master/public/images/NoTourSites.png "Admin message stating no tour sites")
+
 ### 2. How to Create a Tour.
-####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a.	**LOGIN NOTE:** After you log in, if the page does not automatically refresh, you may have to enter the admin URL again (your url + `admin/`) to get the admin. For Emory [http://opentour.emory.edu/admin](http://opentour.emory.edu/admin).
-####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b.	Once you are logged-in, go to your “Tour Site”.  All your work will stay within your named Tour Site. The name of your tour site will also be the URL to which visitors will go.  Do NOT try to create a new tour outside of your tour site. Do NOT try to create a tour from the main admin page before clicking on your tour site.
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i.	E.g. *http://opentour.emory.edu/tour-site-name/* will be the URL for tours created in the tour site called “Tour Site Name”. 
+####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a.	Once you are logged-in, go to your “Tour Site”.  All your work will stay within your named Tour Site. The name of your tour site will also be the URL to which visitors will go.  <br/>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i.	E.g. *http://opentour.emory.edu/tour-site-name/* will be the URL for tours created in the tour site called “Tour Site Name”. <br/>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii.	The name of your tour site should fit on one line on a mobile phone for best legibility. This will be under 25 characters on most mobile phones and we recommend around 22 characters or shorter. 
 
 ![Click on Tour Site](https://github.com/jcmundy/embertestapp/blob/master/public/images/ClickOnTourSite.png "Click on your Tour Site")
+
+####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b.	**Sharing the site:** You should not be able to access other tour sites, but if you have access to multiple projects, Do NOT try to create a new tour outside of your current tour site. Do NOT try to create a tour from the main admin page before clicking on your tour site. Do NOT edit, delete, or otherwise alter the tours of other users who may share your tour site.
 
 ####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;c.	Once you are in your Tour Site, you can choose the “New Tour” button to create a tour!  If you already created your tour, click on its name to edit it.
 
