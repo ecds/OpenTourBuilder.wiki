@@ -86,7 +86,15 @@ If you want to use OpenTour, you can find out more [here](http://digitalscholars
 ####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;n.	*New in 3.1* You can now choose to overlay an image or map over the Google map in OpenTour. This allows you to use historical maps on your tour, to create tours of fictional places, or to even create a "tour" of an artwork.
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i.	Just *click on Select A File* in the gray box, and choose your image.<br>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii. Once you have uploaded your image, you will see it over the map on the right. There are four large circles, one at each corner.  You can click and drag any of the circles to resize the map or image.<br/>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;iii. ***Tip*** If you want to have the map display at an angle, you can rotate the map in an external software, such as Photoshop, and save it with a transparent background as a .png file. The transparent sections will show the Google map.		
+
+  ![Adding an Overlay Map](https://github.com/jcmundy/embertestapp/blob/master/public/images/AddingOverlayMap.png?raw=true "Adding an Overlay Map")
+
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;iii. ***Tip*** If you want to have the map display at an angle, you can rotate the map in an external software, such as Photoshop, and save it with a transparent background as a .png file. The transparent sections will show the Google map.<br/>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;iv. The map will now also show in any stops that you create in the admin, so that you can position your points over the overlay map.<br/>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;v. ***Tip*** Keep in mind where the points go on your map, so that you have a border of map around them.
+
+  ![Example Overlay Map with Dummy Text](https://github.com/jcmundy/embertestapp/blob/master/public/images/ExampleOverlayMapDummyText.png?raw=true "Example Overlay Map with Dummy Text")
+
 ####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;o.	Next the Travel Modes section allows you to select which of Google’s travel modes you want your users to see when they are getting directions.
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i.	The options are Walking, Bicycling, Driving, and Transit. In many cases you may want to only show users a couple of relevant options, instead of all four. On the front end they will be able to choose between whichever of these four modes you enable.  Enable a mode by checking the check-box (square) to its right, under the Enable column. <br/>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii.	In this section you also set the default mode, which shows up without user interaction for all your tour stops. To choose a default mode, check the radio button (circle) to the right of the mode, in the Default column.
