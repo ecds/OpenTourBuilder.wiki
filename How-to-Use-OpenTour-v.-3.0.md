@@ -1,5 +1,5 @@
 # OpenTour v. 3.0 Manual (including 3.1 updates)
-Updated February 28, 2022.
+Updated March 29, 2022.
 
 For installation instructions for v. 3.0, see the [README.md](https://github.com/ecds/OpenTourBuilder/blob/develop/README.md). This is an overview using OpenTour v. 3.0 for your projects. It assumes you already have OpenTour v. 3.0 set up on your system or have access to an installation and have a url ready.
 
@@ -18,6 +18,7 @@ If you want to use OpenTour, you can find out more [here](http://digitalscholars
 ### 4. [Add Tour Pages](https://github.com/ecds/OpenTourBuilder/wiki/How-to-Use-OpenTour-v.-3.0#4-how-to-add-tour-pages "Add Tour Pages")
 ### 5. [How-To Information](https://github.com/ecds/OpenTourBuilder/wiki/How-to-Use-OpenTour-v.-3.0#5-additional-how-to-information "Additional How-To")
 ### 6. [Using OpenTour](https://github.com/ecds/OpenTourBuilder/wiki/How-to-Use-OpenTour-v.-3.0#6-using-an-opentour-tour "Using OpenTour")
+### 7. [Troubleshooting](https://github.com/ecds/OpenTourBuilder/wiki/How-to-Use-OpenTour-v.-3.0#7-troubleshooting "Troubleshooting")
 
 ***
 
@@ -218,4 +219,23 @@ Example timeline using ‘background’ field and short text. You can see more o
 
 ####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b.	When accessing a tour on a mobile device, a user can click on an audio icon, in the shape of a headset, located at the top left corner of a text block. This will start an audio readout of the text by a computer voice.
 
-![Audio Icon](https://github.com/jcmundy/embertestapp/blob/master/public/images/AudioPublic.png?raw=true "Accessible Audio Icon")<br/>
+![Audio Icon](https://github.com/jcmundy/embertestapp/blob/master/public/images/AudioPublicSmall.png?raw=true "Accessible Audio Icon")<br/>
+
+### 7. Troubleshooting:
+####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a.	My iframed content is displaying oddly. What do I do?
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i.	Try including the width and height information for a clear display on desktop and mobile. We recommend “width=100%” and height=“350px” so that it will load and be visible on a mobile phone screen. <br/> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii.	Check out more information [on Iframes](https://github.com/ecds/OpenTourBuilder/wiki/How-to-Use-OpenTour-v.-3.0#afor-any-iframe-in-opentour "Iframe Information").
+####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b.	Why are the filenames showing up under my images and titles I didn't create on videos in the media slider?
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i.	The "Image Title" field imports the image filename or the title of a video from Vimeo or Youtube. OpenTour Builder is designed to ignore image filenames, but it will display the imported title of a video.  In some cases you may see an image filename display due to the editing process. In order to fix this, you need to edit the "Image Title" field for that media item.
+
+  ![Image With Filename](https://github.com/jcmundy/embertestapp/blob/master/public/images/ImageTitleWithFIlename.png?raw=true "Image With Title Filename")<br/>
+
+  ![Audio Icon](https://github.com/jcmundy/embertestapp/blob/master/public/images/MediaItemEdit.png?raw=true "Click Edit")<br/>
+
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii.	Go to the media item (image, video clip, or SoundCloud audio clip) in the media slider in the admin.  Click "EDIT" under the image.  This will open the edit menu for that media item.
+
+  ![Audio Icon](https://github.com/jcmundy/embertestapp/blob/master/public/images/MediaMetadata.png?raw=true "Image Edit Menu")<br/>
+
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;iii.	In that menu, delete the filename or title from the "Image Title" field. If you leave this field blank, the image or video will display with NO gray bar and NO title.  You can input any title that you want, and it will display in the gray bar on the mobile and desktop tour.<br/>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;iv.  Edit the "Image Caption" field to add more information on the image or video that you want to ONLY display if a user clicks on that image or video for more information.  This field will not display by default, and can include a description, as well as copyright or licensing information.
+####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b.	When I click on my tour from a tour site it goes to the wrong tour. OR When I click on a stop, my tour goes to the wrong stop. What is going on?
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i.	Remember, you cannot have two tours with the same name in your Tour Site, and you cannot have two stops with the same name in one Tour.  This will cause errors in the URLs, and you will also go to the first of the two (tours or stops). If you are running into this problem, just change the name of one, and it should solve the problem.
