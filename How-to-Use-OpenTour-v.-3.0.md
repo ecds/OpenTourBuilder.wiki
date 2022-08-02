@@ -183,6 +183,7 @@ If you want to use OpenTour, you can find out more [here](http://digitalscholars
 
 ####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;e.	Add any page content you want through the Page Content section. It contains the same basic text editor seen on the main tour page and the stops.
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i.	The “html” button `[</> SOURCE]` will allow for iframes or other unique content and styling.<br/>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii.	The “Link” line will show the public link to this page, for reference.<br/>
 ####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;f.	Click SAVE at the bottom of the Page menu, and then the bottom of the overall tour page.
 
 ### 5. Additional "how-to" information:
