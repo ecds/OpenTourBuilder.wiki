@@ -108,7 +108,7 @@ If you want to use OpenTour, you can find out more [here](http://digitalscholars
 
 ![Youtube Video](https://github.com/jcmundy/embertestapp/blob/master/public/images/AddMedium.png?raw=true "Videos")
 
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii.	**Add Images** – To add images, go to the section “Drag and drop images onto this area to upload them or Upload an Image” and click “Upload an Image”.  Select the image that you want from your computer and click “Save”.
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii.	**Add Images** – To add images, go to the section “Drag and drop images onto this area to upload them or Upload an Image” and click “Upload an Image”.  Select the image that you want from your computer and click “Save”. **Note** The images will show full width in a 16:9 image ratio. A 4:3 image will have a white border on two sides. Any sized image can fit, however.
 
 ![Media reordering](https://github.com/jcmundy/embertestapp/blob/master/public/images/MediaOrderMore.png?raw=true "Click and drag to reorder media")
 
