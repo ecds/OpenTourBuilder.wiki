@@ -18,7 +18,7 @@ If you want to use OpenTour, you can find out more [here](http://digitalscholars
 ### 4. [Add Tour Pages](https://github.com/ecds/OpenTourBuilder/wiki/How-to-Use-OpenTour-v.-3.0#4-how-to-add-tour-pages "Add Tour Pages")
 ### 5. [How-To Information](https://github.com/ecds/OpenTourBuilder/wiki/How-to-Use-OpenTour-v.-3.0#5-additional-how-to-information "Additional How-To")
 ### 6. [Using OpenTour](https://github.com/ecds/OpenTourBuilder/wiki/How-to-Use-OpenTour-v.-3.0#6-using-an-opentour-tour "Using OpenTour")
-### 7. [Troubleshooting](https://github.com/ecds/OpenTourBuilder/wiki/How-to-Use-OpenTour-v.-3.0#7-troubleshooting "Troubleshooting")
+### 7. [Troubleshooting Problems](https://github.com/ecds/OpenTourBuilder/wiki/How-to-Use-OpenTour-v.-3.0#7-troubleshooting "Troubleshooting")
 
 ***
 
