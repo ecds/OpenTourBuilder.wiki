@@ -1,5 +1,5 @@
 # OpenTour v. 3.0 Manual (including 3.1 updates)
-Updated September 8, 2022.
+Updated November 2, 2022.
 
 For installation instructions for v. 3.0, see the [README.md](https://github.com/ecds/OpenTourBuilder/blob/develop/README.md). This is an overview using OpenTour v. 3.0 for your projects. It assumes you already have OpenTour v. 3.0 set up on your system or have access to an installation and have a url ready.
 
@@ -207,7 +207,13 @@ Example timeline using ‘background’ field and short text. You can see more o
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i.	If you want to include an interactive 3d Matterport scan of a stop related to your tour stop, you can do so in a page, the main tour page, or in an individual stop by using the html button `[</> SOURCE]` and iframing in the Matterport tour link.<br/>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii.	The iframe settings must be `<iframe src="<matterport Url>"></iframe>` where the `<matterport Url>` is the url to your particular 3d view. <br/>
 
-####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;d.	For Soundcloud audio in OpenTour: ** This information was for OpenTOUR 3.0 - SoundCloud audio can now be added to the standard Media slider. **Copy the embed code and paste in the Media bar.
+####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;d.	For a Theta 360 view in OpenTour:
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i.	If you want to include an interactive 360 Theta scan of a stop related to your tour stop, you can do so in a page, the main tour page, or in an individual stop by using the html button `[</> SOURCE]` and iframing in the Theta embed link.<br/>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii.	The iframe settings must be `<iframe src="<Theta embed Url>"></iframe>` where the `<Theta embed Url>` is the url to your particular 360 view. <br/>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii.	To get the embed URL, click the icon with four arrows pointing out, on your Theta 360 post page, below your 360 image. This will bring up a pop-up. The URL of the pop-up is your Theta embed URL.<br/>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;iv.	The iframe settings will need width and height. Something like “width=100%” and height=“350px” will make it so that it will load and be visible on a mobile phone screen. <br/>
+
+####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;e.	For Soundcloud audio in OpenTour: ** This information was for OpenTOUR 3.0 - SoundCloud audio can now be added to the standard Media slider. **Copy the embed code and paste in the Media bar.
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i.	If you want to include an audio clip related to your tour stop or tour, you can do so in a page, the main tour page, or in an individual stop by using the html button `[</> SOURCE]` and iframing in the particular clip from Soundcloud.<br/>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii.	The iframe settings must be `<iframe src="<soundcloud Url>"></iframe>` where the `<soundcloud Url>` is the url to your particular audio clip. <br/>
 
