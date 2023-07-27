@@ -185,7 +185,12 @@ If you want to use OpenTour, you can find out more [here](http://digitalscholars
 ####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;e.	Add any page content you want through the Page Content section. It contains the same basic text editor seen on the main tour page and the stops.
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i.	The “html” button `[</> SOURCE]` will allow for iframes or other unique content and styling.<br/>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii.	The “Link” line will show the public link to this page, for reference.<br/>
-####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;f.	Click SAVE at the bottom of the Page menu, and then the bottom of the overall tour page.
+####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;f.	Click SAVE at the bottom of the Page menu, and then the bottom of the overall tour page.<br/>
+####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;g.	Text on OpenTour Pages defaults to light text for Desktop view and Dark text for Mobile view. If you plan to alter your html/css for Page text, keep in mind that this may make it harder to read on either Desktop or Mobile. See the default text color for Desktop view and Mobile view below.
+
+![Tour Page Desktop](https://github.com/jcmundy/embertestapp/blob/master/public/images/Page_Text.png?raw=true "Page Text on Desktop")
+![Tour Page Mobile](https://github.com/jcmundy/embertestapp/blob/master/public/images/Page_TextMobile.png?raw=true "Page Text on Mobile")
+
 
 ### 5. Additional "how-to" information:
 ####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a.	For any iframe in OpenTour:
