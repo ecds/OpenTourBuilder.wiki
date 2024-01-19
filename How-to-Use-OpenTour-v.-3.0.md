@@ -11,6 +11,12 @@ If you want to use OpenTour, you can find out more [here](http://digitalscholars
 
 ***All old URLs will continue to work*** (there will be no interruption in function).
 
+## Add a Login to a Tour site: <br/>
+**To add a ***New*** account to your Tour Site, follow the instructions for "Log in" below and then contact the OpenTour administrator to add Tour Site permissions. <u>YOU must create the account</u> (by logging in once) before the administrator can give it Tour Site access.**
+
+**LOGIN NOTE:** The first time you log in you will see the admin message *You have not been added to any tour sites. Please contact an administrator.* You can click on 'administrator' for the Readux admin email address. Once you are added to a tour site, you will see your tour site name in this location.<br/><br/>
+**COMMON ISSUE:** If you log in and find the above message (*You have not been added to any tour sites. Please contact an administrator.*) instead of your tour site, when you have had access to a tour site in the past, *please first check that you logged in with the correct Gmail/Facebook/Github account*. Your OpenTour tour site permissions are tied to the specific email address you use to log in, and if you use a different social media account, you will not be able to access your tour site. OpenTour will add you as a different (new) user!
+
 ## Contents:
 ### 1. [Log in](https://github.com/ecds/OpenTourBuilder/wiki/How-to-Use-OpenTour-v.-3.0#1-how-to-log-in-this-manual-uses-emory-universitys-installation-of-opentour-v-31-as-an-example-read-more-about-ecdss-opentour "log in")
 ### 2. [Create a Tour](https://github.com/ecds/OpenTourBuilder/wiki/How-to-Use-OpenTour-v.-3.0#2-how-to-create-a-tour "Create a Tour")
@@ -39,7 +45,7 @@ If you want to use OpenTour, you can find out more [here](http://digitalscholars
 
 ####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;f.	**LOGIN NOTE:** After you log in, if the page does not automatically refresh, you may have to enter the admin URL again (your url + `admin/`) to get the admin. For Emory [http://opentour.site/admin](http://opentour.site/admin).
 ####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;g.	**LOGIN NOTE:** The first time you log in you will see the admin message *You have not been added to any tour sites. Please contact an administrator.* You can click on 'administrator' for the Readux admin email address. Once you are added to a tour site, you will see your tour site name in this location.
-####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;h.	**COMMON ISSUE:** If you log in and find the above message (also pictured in image below) instead of your tour site, when you have had access to a tour site in the past, *please first check that you logged in with the correct Gmail/Facebook/Github/Twitter account*. Your OpenTour tour site permissions are tied to the specific email address you use to log in, and if you use a different social media account, you will not be able to access your tour site. OpenTour will register you a different (new) user!
+####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;h.	**COMMON ISSUE:** If you log in and find the above message (also pictured in image below) instead of your tour site, when you have had access to a tour site in the past, *please first check that you logged in with the correct Gmail/Facebook/Github account*. Your OpenTour tour site permissions are tied to the specific email address you use to log in, and if you use a different social media account, you will not be able to access your tour site. OpenTour will register you as a different (new) user!
 
 ![No tour sites](https://github.com/jcmundy/embertestapp/blob/master/public/images/NoTourSites3_1.png?raw=true "Admin message stating no tour sites")
 
