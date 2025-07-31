@@ -1,5 +1,5 @@
 # OpenTour v. 3.0 Manual (including 3.1 updates)
-Updated November 2, 2022.
+Updated July 31, 2025.
 
 For installation instructions for v. 3.0, see the [README.md](https://github.com/ecds/OpenTourBuilder/blob/develop/README.md). This is an overview using OpenTour v. 3.0 for your projects. It assumes you already have OpenTour v. 3.0 set up on your system or have access to an installation and have a url ready.
 
