@@ -1,5 +1,6 @@
 Last modified April 26, 2022 
 
+These Terms of Service apply to use of the ECDS installation of the [ECDS OpenTour Builder software](https://opentour.site/).<br/>
 Please contact ECDS at ecds@emory.edu with any questions about copyright infringement. 
 
 ## 1. Introduction 
