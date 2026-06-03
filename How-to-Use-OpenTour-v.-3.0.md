@@ -14,7 +14,7 @@ If you want to use OpenTour, you can find out more [here](http://digitalscholars
 ## Add a Login to a Tour site: <br/>
 **To add a ***New*** account to your Tour Site, follow the instructions for "Log in" below and then contact the OpenTour administrator to add Tour Site permissions. <u>YOU must create the account</u> (by logging in once) before the administrator can give it Tour Site access.**
 
-**LOGIN NOTE:** The first time you log in you will see the admin message *You have not been added to any tour sites. Please contact an administrator.* You can click on 'administrator' for the Readux admin email address. Once you are added to a tour site, you will see your tour site name in this location.<br/><br/>
+**LOGIN NOTE:** The first time you log in you will see the admin message *You have not been added to any tour sites. Please contact an administrator.* You can click on 'administrator' for the ECDS admin email address. Once you are added to a tour site, you will see your tour site name in this location.<br/><br/>
 **COMMON ISSUE:** If you log in and find the above message (*You have not been added to any tour sites. Please contact an administrator.*) instead of your tour site, when you have had access to a tour site in the past, *please first check that you logged in with the correct Gmail/Facebook/Github account*. Your OpenTour tour site permissions are tied to the specific email address you use to log in, and if you use a different social media account, you will not be able to access your tour site. OpenTour will add you as a different (new) user!
 
 ## Contents:
