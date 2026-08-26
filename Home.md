@@ -37,7 +37,7 @@ If you want a unique domain name or more control over the visual design of your 
 
 ## Who can apply?
 
-If you are interested in using OpenTour through a partnership or are interested in your own installation of OpenTour 3.0, please go to the [ECDS Homepage](https://digitalscholarship.emory.edu/resources/projects.html) and set up a consultation meeting with us to discuss options.
+If you are interested in using OpenTour through a partnership or are interested in your own installation of OpenTour 3.0, please go to the [ECDS Application Page](https://digitalscholarship.emory.edu/opentour-builder-proposal-process/) and set up a consultation meeting with us to discuss options.
 
 All tours need to fit within the ECDS and Emory mission and be approved for a partnership.
 
