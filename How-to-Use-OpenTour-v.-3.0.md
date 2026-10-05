@@ -31,7 +31,7 @@ If you want to use OpenTour, you can find out more [on the about page](https://g
 ***
 
 ### 1. How to Log in. 
- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;	**Note:** This manual uses Emory University’s installation of OpenTour v. 3.1/4.0 as an example [(Read more about ECDS's OpenTour.)](http://digitalscholarship.emory.edu/projects/software/open-tour.html "ECDS OpenTour").
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;	**Note:** This manual uses Emory University’s installation of OpenTour v. 3.1/4.0 as an example [(Read more about ECDS's OpenTour.)](https://github.com/ecds/OpenTourBuilder/wiki "ECDS OpenTour").
 ####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a.	Go to your url + `/admin`.
  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i.	for Emory that is [http://opentour.site/admin](http://opentour.site/admin). If you are logging into an Emory hosted tour site, log into https://your-tour-site-name.opentour.site/admin/, replacing *your-tour-site-name* with the url for your Tour Site.<br/>
 ####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b.	Log in by using your chosen social media account 
