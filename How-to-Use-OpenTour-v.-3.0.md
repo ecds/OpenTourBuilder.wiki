@@ -30,36 +30,46 @@ If you want to use OpenTour, you can find out more [on the about page](https://g
 
 ***
 
-### 1. How to Log in. This manual uses Emory University’s installation of OpenTour v. 3.1 as an example [(Read more about ECDS's OpenTour.)](http://digitalscholarship.emory.edu/projects/software/open-tour.html "ECDS OpenTour").
-####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a.	Go to your url + `/admin`, for Emory that is [http://opentour.site/admin](http://opentour.site/admin). If you are logging into an Emory hosted tour site, log into https://your-tour-site-name.opentour.site/admin/, replacing *your-tour-site-name* with the url for your Tour Site.
-####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b.	Log in by using your chosen social media account (***this must be the same one that was set up as a user for this tour site***). Click the Red 'G' Google bar for gmail, blue 'f' for Facebook, black Github bar for your Github account, or the light blue Twitter for your Twitter account.
- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i.	**Note:** this will also log you into gmail/Facebook/Github/Twitter on this browser. If you go to your mail, google, youtube, etc., you will see that. So, you may want to go log out of gmail after you finish working on the tour (particularly on public computers).<br/>
- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii.	**Note:** If you are already logged into Gmail/Facebook/Github/Twitter in the browser that you are using, OpenTour may automatically accept your login without requiring your password a second time, and redirect you automatically to the admin after you choose your account name.<br/>
-####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;c.	*Note:* If you get an error when you try to log in, check to see if you are already logged into Gmail/Facebook/Github/Twitter on another tab, and try logging out before logging back into OpenTour.<br/>
-####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;d.	*Note:* The first time you log into the OpenTour app, you will be presented with the OpenTour *Terms of Service agreement*. Agree by clicking 'Agree' at the bottom to proceed.<br/>
+### 1. How to Log in. 
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;	**Note:** This manual uses Emory University’s installation of OpenTour v. 3.1 as an example [(Read more about ECDS's OpenTour.)](http://digitalscholarship.emory.edu/projects/software/open-tour.html "ECDS OpenTour").
+####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a.	Go to your url + `/admin`.
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i.	for Emory that is [http://opentour.site/admin](http://opentour.site/admin). If you are logging into an Emory hosted tour site, log into https://your-tour-site-name.opentour.site/admin/, replacing *your-tour-site-name* with the url for your Tour Site.
+####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b.	Log in by using your chosen social media account 
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i.	(***this must be the same one that was set up as a user for this tour site***). Click the Red 'G' Google bar for gmail, blue 'f' for Facebook, black Github bar for your Github account, or the light blue Twitter for your Twitter account.
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii.	**Note:** this will also log you into gmail/Facebook/Github/Twitter on this browser. If you go to your mail, google, youtube, etc., you will see that. So, you may want to go log out of gmail after you finish working on the tour (particularly on public computers).<br/>
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;iii.	**Note:** If you are already logged into Gmail/Facebook/Github/Twitter in the browser that you are using, OpenTour may automatically accept your login without requiring your password a second time, and redirect you automatically to the admin after you choose your account name.<br/>
+####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;c.	**Login Error**
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i.	*Note:* If you get an error when you try to log in, check to see if you are already logged into Gmail/Facebook/Github/Twitter on another tab, and try logging out before logging back into OpenTour.<br/>
+####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;d.	**OpenTour Terms of Service agreement**
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i.	*Note:* The first time you log into the OpenTour app, you will be presented with the OpenTour *Terms of Service agreement*. Agree by clicking 'Agree' at the bottom to proceed.<br/>
 ####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;e.      The login page looks like this:
 
 ![Login Screen](https://raw.githubusercontent.com/jcmundy/embertestapp/master/public/images/LoginScreenOptions3_1.png "Login Screen")
 
-####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;e.      Once logged in you will periodically see (?) icons with help text. Hover over a (?) icon to reveal help text on the related buttons and elements.
+####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;f.      Help text (?) in the admin.
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i.	Once logged in you will periodically see (?) icons with help text. Hover over a (?) icon to reveal help text on the related buttons and elements.
 
 ![Help Text example - Help Text for Publish Button](https://github.com/jcmundy/embertestapp/raw/master/public/images/help_text.png "Help Text Example")
 
-####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;f.	**LOGIN NOTE:** After you log in, if the page does not automatically refresh, you may have to enter the admin URL again (your url + `admin/`) to get the admin. For Emory [http://opentour.site/admin](http://opentour.site/admin).
-####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;g.	**LOGIN NOTE:** The first time you log in you will see the admin message *You have not been added to any tour sites. Please contact an administrator.* You can click on 'administrator' for the Readux admin email address. Once you are added to a tour site, you will see your tour site name in this location.
-####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;h.	**COMMON ISSUE:** If you log in and find the above message (also pictured in image below) instead of your tour site, when you have had access to a tour site in the past, *please first check that you logged in with the correct Gmail/Facebook/Github account*. Your OpenTour tour site permissions are tied to the specific email address you use to log in, and if you use a different social media account, you will not be able to access your tour site. OpenTour will register you as a different (new) user!
+####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;g.	**LOGIN NOTE:** May need to refresh after login
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i.	**LOGIN NOTE:** After you log in, if the page does not automatically refresh, you may have to enter the admin URL again (your url + `admin/`) to get the admin. For Emory [http://opentour.site/admin](http://opentour.site/admin).
+####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;h.	**LOGIN NOTE:** Getting access to a Tour Site.
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i.	**LOGIN NOTE:** The first time you log in you will see the admin message *You have not been added to any tour sites. Please contact an administrator.* You can click on 'administrator' for the Readux admin email address. Once you are added to a tour site, you will see your tour site name in this location.
+####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i.	**COMMON ISSUE:** If you log in and find the above message (also pictured in image below) instead of your tour site, when you have had access to a tour site in the past, *please first check that you logged in with the correct Gmail/Facebook/Github account*. Your OpenTour tour site permissions are tied to the specific email address you use to log in, and if you use a different social media account, you will not be able to access your tour site. OpenTour will register you as a different (new) user!
 
 ![No tour sites](https://github.com/jcmundy/embertestapp/blob/master/public/images/NoTourSites3_1.png?raw=true "Admin message stating no tour sites")
 
-####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i.	The Documentation link available in the header brings the user to this guide for help.
+####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;j.	The Documentation link available in the header brings the user to this guide for help.
 ### 2. How to Create a Tour.
-####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a.	Once you are logged-in, go to your “Tour Site”.  All your work will stay within your named Tour Site. The name of your tour site will also be the URL to which visitors will go.  <br/>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i.	E.g. *http://tour-site-name.opentour.site/* will be the URL for tours created in the tour site called “Tour Site Name”. <br/>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii.	The name of your tour site should fit on one line on a mobile phone for best legibility. This will be under 25 characters on most mobile phones and we recommend around 22 characters or shorter.
+####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a.	Once you are logged-in, go to your “Tour Site”.  
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i.	All your work will stay within your named Tour Site. The name of your tour site will also be the URL to which visitors will go.  <br/>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii.	E.g. *http://tour-site-name.opentour.site/* will be the URL for tours created in the tour site called “Tour Site Name”. <br/>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;iii.	The name of your tour site should fit on one line on a mobile phone for best legibility. This will be under 25 characters on most mobile phones and we recommend around 22 characters or shorter.
 
 ![Click on Tour Site](https://github.com/jcmundy/embertestapp/blob/master/public/images/ClickOnTourSite.png?raw=true "Click on your Tour Site")
 
-####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b.	**Sharing the site:** You should not be able to access other tour sites, but if you have access to multiple projects, Do NOT try to create a new tour outside of your current tour site. Do NOT try to create a tour from the main admin page before clicking on your tour site. Do NOT edit, delete, or otherwise alter the tours of other users who may share your tour site.
+####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b.	**Sharing the site:** Take care and be kind to other users.
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i.	You should not be able to access other tour sites, but if you have access to multiple projects, *Do NOT* try to create a new tour outside of your current tour site. *Do NOT* try to create a tour from the main admin page before clicking on your tour site. **Do NOT edit, delete, or otherwise alter the tours of other users** who may share your tour site.
 
 ####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;c.	Once you are in your Tour Site, you have a few options.
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i.	You can choose the **“New Tour”** button to create a tour!<br/>
@@ -230,9 +240,10 @@ Example timeline using ‘background’ field and short text. You can see more o
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii.	To get the embed URL, click the icon with four arrows pointing out, on your Theta 360 post page, below your 360 image. This will bring up a pop-up. The URL of the pop-up is your Theta embed URL.<br/>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;iv.	The iframe settings will need width and height. Something like “width=100%” and height=“350px” will make it so that it will load and be visible on a mobile phone screen. <br/>
 
-####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;e.	For Soundcloud audio in OpenTour: ** This information was for OpenTOUR 3.0 - SoundCloud audio can now be added to the standard Media slider. **Copy the embed code and paste in the Media bar.
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i.	If you want to include an audio clip related to your tour stop or tour, you can do so in a page, the main tour page, or in an individual stop by using the html button `[</> SOURCE]` and iframing in the particular clip from Soundcloud.<br/>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii.	The iframe settings must be `<iframe src="<soundcloud Url>"></iframe>` where the `<soundcloud Url>` is the url to your particular audio clip. <br/>
+####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;e.	For Soundcloud audio in OpenTour (3.0): 
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i.	** This information was for OpenTOUR 3.0 - SoundCloud audio can now be added to the standard Media slider. **Copy the embed code and paste in the Media bar.
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii.	If you want to include an audio clip related to your tour stop or tour, you can do so in a page, the main tour page, or in an individual stop by using the html button `[</> SOURCE]` and iframing in the particular clip from Soundcloud.<br/>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;iii.	The iframe settings must be `<iframe src="<soundcloud Url>"></iframe>` where the `<soundcloud Url>` is the url to your particular audio clip. <br/>
 
 ### 6. Using an OpenTour Tour:
 ####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a.	Using Turn-by-turn directions.
