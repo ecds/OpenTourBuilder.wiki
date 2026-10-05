@@ -235,16 +235,27 @@ Example timeline using ‘background’ field and short text. You can see more o
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii.	The iframe settings must be `<iframe src="<soundcloud Url>"></iframe>` where the `<soundcloud Url>` is the url to your particular audio clip. <br/>
 
 ### 6. Using an OpenTour Tour:
-####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a.	Maps on desktop are now (10/2026) provided by open-source MapLibre. On mobile, maps and map directions are provided using Google maps, and a user can get directions from their current location to the desired map stop.  
+####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a.	Using Turn-by-turn directions.
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i.	Maps on desktop are now (10/2026) provided by open-source MapLibre. On mobile, maps and map directions are provided using Google maps, and a user can get directions from their current location to the desired map stop.  
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i.	To do this, make sure that the phone is set to allow location access for the mobile browser.<br/>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii.	 Then go to the Menu of the tour on the top left.  Click "manage preferences" to open the Cookie Settings menu. Turn on the toggle next to "Google Maps" to allow the app location access. You can read through and make choices based on the other options.<br/>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;iii.	 You will also get a pop-up with this information.
 
   ![Toggles](https://github.com/jcmundy/embertestapp/blob/master/public/images/cookies-preferences.png?raw=true  "Menu for cookies")<br/>
 
-####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b.	When accessing a tour on a mobile device, a user can click on an audio icon, in the shape of a headset, located at the top left corner of a text block. This will start an audio readout of the text by a computer voice.
+####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b.	Using audio voice overs.
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i.	When accessing a tour on a mobile device, a user can click on an audio icon, in the shape of a headset, located at the top left corner of a text block. This will start an audio readout of the text by a computer voice.
 
 ![Audio Icon](https://github.com/jcmundy/embertestapp/blob/master/public/images/AudioPublicSmall.png?raw=true "Accessible Audio Icon")<br/>
+
+####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;c.	Tour time estimates:
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i.	When looking at tours on a Tour Site, published tours will provide an estimate of the time it takes to walk to all of the stops (or drive for driving tours). They will also provide an estimate how long it will take to read the text of the tour. 
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*NOTE* These times are provided as estimates to assist users, and cannot be confirmed as accurate.
+
+![Time Estimates](https://github.com/jcmundy/embertestapp/blob/master/public/images/tour-time-estimates.png?raw=true "Drive and Walking Time Estimate")<br/>
+
+####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.	Using the Tour site:
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i.	On the Tour Site, a list of published tours will appear as tiles. Click on any tour to go to that tour's page.  At the top of the Tour Site, you will see "List" and "Map". List will show you the list of tours by name, tiled, as it is by default. If you switch to "Map", you will see the locations of the tours on a map, so that you can choose a tour by its general location.
 
 ### 7. Troubleshooting:
 ####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a.	I cannot get logged in! What is going on?
