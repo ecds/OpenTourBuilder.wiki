@@ -1,7 +1,7 @@
 # OpenTour v. 3.0 Manual (including 3.1 updates for admin / 4.0 updates for public view)
 Updated October 5, 2026.
 
-For installation instructions for v. 3.0, see the [README.md](https://github.com/ecds/OpenTourBuilder/blob/develop/README.md). This is an overview using OpenTour v. 3.0 for your projects. It assumes you already have OpenTour v. 3.0 set up on your system or have access to an installation and have a url ready.
+For installation instructions for v. 3.0+, see the [README.md](https://github.com/ecds/OpenTourBuilder/blob/develop/README.md). This is an overview using OpenTour v. 3.0+ for your projects. It assumes you already have OpenTour v. 3.0+ set up on your system or have access to an installation and have a url ready.
 
 If you want to use OpenTour, you can find out more [on the about page](https://github.com/ecds/OpenTourBuilder/wiki) and apply for a site [on the Emory webpage](https://digitalscholarship.emory.edu/opentour-builder-proposal-process/) or read about teaching with the OpenTour app [on the ECDS blog](https://scholarblogs.emory.edu/ecds/ecds-resources-feature-opentour/) and find out how to apply for help in getting your own site.
 
