@@ -1,5 +1,5 @@
-# OpenTour v. 3.0 Manual (including 3.1 updates)
-Updated July 31, 2025.
+# OpenTour v. 3.0 Manual (including 3.1 updates for admin / 4.0 updates for public view)
+Updated October 5, 2026.
 
 For installation instructions for v. 3.0, see the [README.md](https://github.com/ecds/OpenTourBuilder/blob/develop/README.md). This is an overview using OpenTour v. 3.0 for your projects. It assumes you already have OpenTour v. 3.0 set up on your system or have access to an installation and have a url ready.
 
@@ -186,18 +186,18 @@ If you want to use OpenTour, you can find out more [on the about page](https://g
 ####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a.	Tour pages appear in the home menu on the mobile view. They provide additional information that you want to share about the project, that is not related to the map. This can include an “About” page, essays related to the tour subject, a page about the project team who created the tour, or other such non-georeferenced informational pages.
 ####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b.	Click “New Page” to add an informational page with no associated map point.
 ####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;c.	Click on "ADD OTHER PAGES" to copy or duplicate a page from another tour in your Tour Site. You may want to have the same "About the Team" page on every tour, for instance.
-####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;d.	Add a “Page Title” that will show up in the menu on your OpenTour (e.g. About).
+####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;d.	Add a “Page Title” that will show up in the menu on your OpenTour (e.g. Find Out More).
 
-![Tour Page Menu](https://github.com/jcmundy/embertestapp/blob/master/public/images/TourPageMenu.png?raw=true "Public Tour Page Menu")
+![Tour Page Menu](https://github.com/jcmundy/embertestapp/blob/master/public/images/mobile-menu.png?raw=true "Public Tour Page Menu")
 
 ####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;e.	Add any page content you want through the Page Content section. It contains the same basic text editor seen on the main tour page and the stops.
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i.	The “html” button `[</> SOURCE]` will allow for iframes or other unique content and styling.<br/>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii.	The “Link” line will show the public link to this page, for reference.<br/>
 ####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;f.	Click SAVE at the bottom of the Page menu, and then the bottom of the overall tour page.<br/>
-####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;g.	Text on OpenTour Pages defaults to light text for Desktop view and Dark text for Mobile view. If you plan to alter your html/css for Page text, keep in mind that this may make it harder to read on either Desktop or Mobile. See the default text color for Desktop view and Mobile view below.
+####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;g.	Text on OpenTour Pages defaults to light text on a dark background for Desktop view and Mobile view. If you plan to alter your html/css for Page text, keep in mind that this may make it harder to read. See the default text color for Desktop view and Mobile view below.
 
-![Tour Page Desktop](https://github.com/jcmundy/embertestapp/blob/master/public/images/Page_Text.png?raw=true "Page Text on Desktop")
-![Tour Page Mobile](https://github.com/jcmundy/embertestapp/blob/master/public/images/Page_TextMobile.png?raw=true "Page Text on Mobile")
+![Tour Page Desktop](https://github.com/jcmundy/embertestapp/blob/master/public/images/desktop-page.png?raw=true "Page Text on Desktop")
+![Tour Page Mobile](https://github.com/jcmundy/embertestapp/blob/master/public/images/mobile-page.png?raw=true "Page Text on Mobile")
 
 
 ### 5. Additional "how-to" information:
@@ -231,12 +231,12 @@ Example timeline using ‘background’ field and short text. You can see more o
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii.	The iframe settings must be `<iframe src="<soundcloud Url>"></iframe>` where the `<soundcloud Url>` is the url to your particular audio clip. <br/>
 
 ### 6. Using an OpenTour Tour:
-####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a.	Map directions are provided using Google maps, and a user can get directions from their current location to the desired map stop.  
+####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a.	Maps on desktop are now (10/2026) provided by open-source MapLibre. On mobile, maps and map directions are provided using Google maps, and a user can get directions from their current location to the desired map stop.  
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i.	To do this, make sure that the phone is set to allow location access for the mobile browser.<br/>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii.	 Then go to the Menu of the tour on the top left.  Click both toggles to allow the app location access, which should turn them green.<br/>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii.	 Then go to the Menu of the tour on the top left.  Click "manage preferences" to open the Cookie Settings menu. Turn on the toggle next to "Google Maps" to allow the app location access. You can read through and make choices based on the other options.<br/>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;iii.	 You will also get a pop-up with this information.
 
-  ![Toggles](https://github.com/jcmundy/embertestapp/blob/master/public/images/LocationToggles.png?raw=true  "Menu with toggles")<br/>
+  ![Toggles](https://github.com/jcmundy/embertestapp/blob/master/public/images/cookies-preferences.png?raw=true  "Menu for cookies")<br/>
 
 ####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b.	When accessing a tour on a mobile device, a user can click on an audio icon, in the shape of a headset, located at the top left corner of a text block. This will start an audio readout of the text by a computer voice.
 
