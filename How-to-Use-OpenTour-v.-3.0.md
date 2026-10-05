@@ -206,7 +206,8 @@ If you want to use OpenTour, you can find out more [on the about page](https://g
 ####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;j.	Click the “SAVE” button at the bottom of the STOP to save the stop data.
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i.	**NOTE:** It is always best practice to click the stop and tour "SAVE" buttons. While the tour auto-saves, and the overall tour "SAVE" button should save everything, best practice is to click the stop "SAVE" as well to be sure.<br/>
 ####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;k.	Add more stops and then click “Save” at the bottom of the overall tour page.
-####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;l.	You can reorder your stops, and they will renumber automatically. Click on the stop whose position you want to change, and holding down the mouse button, drag it above or below the stop that you want it to go before or after. For example in the sample image below, you can click on stop 6 and drag it above stop 5. This will automatically renumber stop 6 to stop 5.<br/>
+####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;l.	Ordering and reordering your stops (it's easy!)
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i.	You can reorder your stops, and they will renumber automatically. Click on the stop whose position you want to change, and holding down the mouse button, drag it above or below the stop that you want it to go before or after. For example in the sample image below, you can click on stop 6 and drag it above stop 5. This will automatically renumber stop 6 to stop 5.<br/>
 
 ![Reordering a stop](https://raw.githubusercontent.com/jcmundy/embertestapp/master/public/images/Reordering_stops_otb.png?raw=true "Reordering a stop")
 
@@ -214,18 +215,26 @@ If you want to use OpenTour, you can find out more [on the about page](https://g
 
 ![New Tour Page](https://raw.githubusercontent.com/jcmundy/embertestapp/master/public/images/Pages.png "Admin Tour Page Menu")
 
-####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a.	Tour pages appear in the home menu on the mobile view. They provide additional information that you want to share about the project, that is not related to the map. This can include an “About” page, essays related to the tour subject, a page about the project team who created the tour, or other such non-georeferenced informational pages.
-####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b.	Click “New Page” to add an informational page with no associated map point.
-####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;c.	Click on "ADD OTHER PAGES" to copy or duplicate a page from another tour in your Tour Site. You may want to have the same "About the Team" page on every tour, for instance.
-####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;d.	Add a “Page Title” that will show up in the menu on your OpenTour (e.g. Find Out More).
+####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a.	What is a tour page? Where are they?
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i.	Tour pages appear in the header on desktop/laptop and in the home menu on the mobile view. 
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii.	They provide additional information that you want to share about the project, that is not related to the map. This can include an “About” page, essays related to the tour subject, a page about the project team who created the tour, or other such non-georeferenced informational pages.
+####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b.	Click “New Page” 
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i.	to add an informational page with no associated map point.
+####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;c.	Click on "ADD OTHER PAGES" to copy or duplicate a page from another tour in your Tour Site. 
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i.	You may want to have the same "About the Team" page on every tour, for instance.
+####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;d.	Add a “Page Title” 
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i.	The Page Title will show up in the menu on your OpenTour (e.g. Find Out More).
 
 ![Tour Page Menu](https://github.com/jcmundy/embertestapp/blob/master/public/images/mobile-menu.png?raw=true "Public Tour Page Menu")
 
-####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;e.	Add any page content you want through the Page Content section. It contains the same basic text editor seen on the main tour page and the stops.
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i.	The “html” button `[</> SOURCE]` will allow for iframes or other unique content and styling.<br/>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii.	The “Link” line will show the public link to this page, for reference.<br/>
-####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;f.	Click SAVE at the bottom of the Page menu, and then the bottom of the overall tour page.<br/>
-####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;g.	Text on OpenTour Pages defaults to light text on a dark background for Desktop view and Mobile view. If you plan to alter your html/css for Page text, keep in mind that this may make it harder to read. See the default text color for Desktop view and Mobile view below.
+####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;e.	Add any page content you want through the Page Content section. 
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i.	It contains the same basic text editor seen on the main tour page and the stops.
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii.	The “html” button `[</> SOURCE]` will allow for iframes or other unique content and styling.<br/>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;iii.	The “Link” line will show the public link to this page, for reference.<br/>
+####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;f.	Click SAVE 
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i.	Click Save at the bottom of the Page menu, and then the bottom of the overall tour page.<br/>
+####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;g.	**NOTE** Text color / style.
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i.	Text on OpenTour Pages defaults to light text on a dark background for Desktop view and Mobile view. If you plan to alter your html/css for Page text, keep in mind that this may make it harder to read. See the default text color for Desktop view and Mobile view below.
 
 ![Tour Page Desktop](https://github.com/jcmundy/embertestapp/blob/master/public/images/desktop-page.png?raw=true "Page Text on Desktop")
 ![Tour Page Mobile](https://github.com/jcmundy/embertestapp/blob/master/public/images/mobile-page.png?raw=true "Page Text on Mobile")
