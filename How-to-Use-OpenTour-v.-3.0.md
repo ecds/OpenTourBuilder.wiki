@@ -96,7 +96,7 @@ If you want to use OpenTour, you can find out more [on the about page](https://g
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i.	The Tour Meta Description is the text that would show up if someone found your tour by means of a search engine, like Google, or if the tour is shared on social media, like Twitter.  It can be the same as the tour description or shorter and simpler, but cannot have styles (bold, italics, etc.).<br/>
 ####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i.	*New in 3.1* On mobile devices you can click the audio (headset) icon and a computer voice reads out the text. <br/>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i.	Find out more about [audio accessibility](https://github.com/ecds/OpenTourBuilder/wiki/How-to-Use-OpenTour-v.-3.0#6-using-an-opentour-tour "Audio"). New in OpenTour 3.1, you can select in which language the voice reads the text. The default is English, but many other options are available, so that a tour in (for example) Spanish will be read correctly.<br/>
-####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;j. *New in 3.1* Desktop and Mobile header and Links:<br/>
+####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;j. *Updated in 4.0* Desktop and Mobile header and Links:<br/>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i.	In the header on a desktop tour and in the side menu on a mobile tour, the user can find links to the Tour Site home, the main page of the tour, and any 'Pages' on the tour. New in OpenTour 3.1, you can also *add an external link* to this menu. This allows you to link directly to your organization's homepage from a tour. New in OpenTour 4.0, in the mobile menu you will have a link to the Stops page of your tour, so you can return to the stops list at any time.<br/>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii.	To enter the link, fill out both the "Link Text" - the word or phrase that shows up on the menu - and the "Link Address" - the URL to your website.<br/>
 
@@ -155,7 +155,7 @@ If you want to use OpenTour, you can find out more [on the about page](https://g
 ####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;o.	Saving Your Work - and Previewing the Tour.
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i.	Now that you have entered all the data and media for the tour’s landing page, you can save your work and preview.  You can also move on to adding stops.  In either case, save your work by clicking “Save” at the bottom of the page to save the tour.<br/>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii.	**Note:** Some actions, like adding media or reordering media, automatically save the tour. The tour also periodically auto-saves (new in version 3.1).  It is always best to click “Save” after any work! Also keep in mind that not clicking “Save” does not mean that your changes have been undone.  Always check the public tour page after working.<br/>
-####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;p.	Linking to a media slider image or media item.
+####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;p.	**New in 4.0** Linking to a media slider image or media item.
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i.	Once you have uploaded and saved your media item, you can get a link to that item. You can use that link within your stop text (or elsewhere in your tour), to link back to you image or media as an illustration. <br/>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii.    To link to an image, preview the tour, or go to its public facing side. Click on the image or media item in your media slider, so that its pop-up appears. Two links appear in the bottom left of the image. Click "Copy Link", and the link to the media item will be saved to your clipboard. You can then go back to editing your text, and use the link to link to that media item.<br/>
 
@@ -287,11 +287,11 @@ Example timeline using ‘background’ field and short text. You can see more o
 
 ####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;c.	Tour time estimates:
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i.	When looking at tours on a Tour Site, published tours will provide an estimate of the time it takes to walk to all of the stops (or drive for driving tours). They will also provide an estimate how long it will take to read the text of the tour. <br/>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*NOTE* These times are provided as estimates to assist users, and cannot be confirmed as accurate.<br/>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii.   **NOTE** These times are provided as estimates to assist users, and cannot be confirmed as accurate.<br/>
 
 ![Time Estimates](https://github.com/jcmundy/embertestapp/blob/master/public/images/tour-time-estimates.png?raw=true "Drive and Walking Time Estimate")<br/>
 
-####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.	Using the Tour site:
+####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.	**Updated in 4.0** Using the Tour site:
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i.	On the Tour Site, a list of published tours will appear as tiles. Click on any tour to go to that tour's page.  At the top of the Tour Site, you will see "List" and "Map". List will show you the list of tours by name, tiled, as it is by default. If you switch to "Map", you will see the locations of the tours on a map, so that you can choose a tour by its general location.<br/>
 
 ### 7. Troubleshooting:
