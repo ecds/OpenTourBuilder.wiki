@@ -131,6 +131,10 @@ If you want to use OpenTour, you can find out more [on the about page](https://g
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;viii. Click the **ADD OTHER MEDIA** button to add images, video, or audio, to your tour that you have already uploaded or embedded on another tour in your tour site. You will get to choose from a list of all media that has already been uploaded.
 ####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;o.	Now that you have entered all the data and media for the tour’s landing page, you can save your work and preview.  You can also move on to adding stops.  In either case, save your work by clicking “Save” at the bottom of the page to save the tour.
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i.	**Note:** Some actions, like adding media or reordering media, automatically save the tour. The tour also periodically auto-saves (new in version 3.1).  It is always best to click “Save” after any work! Also keep in mind that not clicking “Save” does not mean that your changes have been undone.  Always check the public tour page after working.
+####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;p.	Once you have uploaded and saved your media item, you can get a link to that item. You can use that link within your stop text (or elsewhere in your tour), to link back to you image or media as an illustration. 
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i.    To link to an image, preview the tour, or go to its public facing side. Click on the image or media item in your media slider, so that its pop-up appears. Two links appear in the bottom left of the image. Click "Copy Link", and the link to the media item will be saved to your clipboard. You can then go back to editing your text, and use the link to link to that media item.
+
+![Copy Image Link](https://github.com/jcmundy/embertestapp/blob/master/public/images/copy-image-link.png?raw=true "Click Copy Link to get your image link")
 
 ### 3. How to Add Tour Stops:
 ####  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a.	Click “New Stop”.  You will be presented with a blank stop form.      
